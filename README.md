@@ -6,8 +6,6 @@
 
 
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
-[![Chrome Web Store](https://img.shields.io/chrome-web-store/v/cjkjgbddkaoogdbfffiooeppnmbplpnh?label=Chrome%20Web%20Store)](https://chromewebstore.google.com/detail/personal-ai-memory-local/cjkjgbddkaoogdbfffiooeppnmbplpnh)
-[![Chrome Web Store Users](https://img.shields.io/chrome-web-store/users/cjkjgbddkaoogdbfffiooeppnmbplpnh)](https://chromewebstore.google.com/detail/personal-ai-memory-local/cjkjgbddkaoogdbfffiooeppnmbplpnh)
 [![Manifest V3](https://img.shields.io/badge/Chrome-Manifest%20V3-green.svg)](https://developer.chrome.com/docs/extensions/mv3/)
 [![ChatGPT](https://img.shields.io/badge/ChatGPT-supported-74aa9c?logo=openai&logoColor=white)](https://chatgpt.com)
 [![Claude](https://img.shields.io/badge/Claude-supported-d97757?logo=anthropic&logoColor=white)](https://claude.ai)
@@ -18,7 +16,6 @@
 
 🌐 [繁體中文](README-multi-lan/README.zh-TW.md) | [简体中文](README-multi-lan/README.zh-CN.md) | [English](README-multi-lan/README.en.md) | [日本語](README-multi-lan/README.ja.md) | [한국어](README-multi-lan/README.ko.md) | [Español](README-multi-lan/README.es.md) | [Français](README-multi-lan/README.fr.md) | [Deutsch](README.de.md)
 
-<a href="https://www.producthunt.com/products/personal-ai-memory?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-personal-ai-memory" target="_blank" rel="noopener noreferrer"><img alt="Personal AI Memory - Captures and stores your chat from various AI platforms | Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1089387&amp;theme=light&amp;t=1772644496610"></a>
 
 
 </div>
@@ -32,35 +29,14 @@
 
 ---
 
-## Demo
-
-https://github.com/user-attachments/assets/d2aef66f-30b0-459c-8a92-64b8f5617bf6
-
-
 ## Installation
-
-### For Users — Chrome Web Store
-
-Install directly from the [Chrome Web Store](https://chromewebstore.google.com/detail/personal-ai-memory-local/cjkjgbddkaoogdbfffiooeppnmbplpnh).
-
-> **Note:** The Chrome Web Store version may lag behind the latest release. For the newest features, download the latest `.zip` from the [Releases](../../releases) page and load it manually (see below).
-
-### Manual Install from Release
-
-1. Go to the [Releases](../../releases) page and download the latest `.zip`
-2. Unzip the file
-3. Open Chrome → `chrome://extensions/`
-4. Toggle **Developer mode** on (top-right)
-5. Click **Load unpacked** → select the unzipped folder
 
 ### For Developers — Build from Source
 
 **Requirements:** Node.js 18+, pnpm (`npm install -g pnpm`), Chrome / Edge (MV3)
 
 ```bash
-# Fork this repository to your own GitHub account
-git clone https://github.com/<your-github-username>/personal-ai-memory.git
-cd personal-ai-memory
+# From the project directory
 pnpm install
 
 # Development mode — auto-rebuilds on every save
