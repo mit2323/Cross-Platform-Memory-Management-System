@@ -1,0 +1,4228 @@
+{
+  "generated_at": "2026-12-14T11:09:56.940Z",
+  "dataset_sha256": "90ff613e13df006aa5f4ba0fda690bfe2eb1b24eb756e32ac7e23449af41d698",
+  "dataset_size": 200,
+  "query_count": 50,
+  "top_k": 5,
+  "environment": {
+    "runtime": "Node v26.13.1",
+    "browser": "Not measured (Node.js, fake-indexeddb)",
+    "platform": "win32 10.0.26300 x64",
+    "cpu": "AMD Ryzen AI 7 350 w/ Radeon 860M              ",
+    "logical_cpus": 16,
+    "memory_bytes": 24717639680
+  },
+  "model": "Xenova/paraphrase-multilingual-MiniLM-L12-v2",
+  "model_initialization_ms": 104099.8561,
+  "tokenizer": "Xenova/paraphrase-multilingual-MiniLM-L12-v2",
+  "full_history_tokens": 12798,
+  "network_requests": [
+    {
+      "phase": "model_initialization",
+      "host": "huggingface.co",
+      "method": "GET"
+    },
+    {
+      "phase": "model_initialization",
+      "host": "huggingface.co",
+      "method": "GET"
+    },
+    {
+      "phase": "model_initialization",
+      "host": "huggingface.co",
+      "method": "GET"
+    },
+    {
+      "phase": "model_initialization",
+      "host": "huggingface.co",
+      "method": "GET"
+    }
+  ],
+  "summary": {
+    "semantic": {
+      "hit_at_1": 0.84,
+      "hit_at_5": 0.92,
+      "recall_at_5": 0.86,
+      "precision_at_5": 0.6880000000000002,
+      "reciprocal_rank": 0.8640000000000001,
+      "token_reduction": 0.9693701556425046,
+      "relevant_context_coverage": 0.86,
+      "latency_mean_ms": 5.309514000000782,
+      "latency_median_ms": 5.2317000000039116,
+      "latency_p95_ms": 6.352400000003399,
+      "cold_index_and_first_search_ms": 14.04220000001078
+    },
+    "bm25": {
+      "hit_at_1": 0.4,
+      "hit_at_5": 0.4,
+      "recall_at_5": 0.4,
+      "precision_at_5": 0.32000000000000006,
+      "reciprocal_rank": 0.4,
+      "token_reduction": 0.9878328339342234,
+      "relevant_context_coverage": 0.4,
+      "latency_mean_ms": 2.378721999998961,
+      "latency_median_ms": 2.3135000000038417,
+      "latency_p95_ms": 3.233699999997043,
+      "cold_index_and_first_search_ms": 8.799499999993714
+    },
+    "hybrid": {
+      "hit_at_1": 0.84,
+      "hit_at_5": 0.92,
+      "recall_at_5": 0.86,
+      "precision_at_5": 0.6880000000000002,
+      "reciprocal_rank": 0.8640000000000001,
+      "token_reduction": 0.9693701556425046,
+      "relevant_context_coverage": 0.86,
+      "latency_mean_ms": 5.671874000001116,
+      "latency_median_ms": 5.496400000003632,
+      "latency_p95_ms": 6.8523000000132015,
+      "cold_index_and_first_search_ms": 11.654500000004191
+    }
+  },
+  "results": [
+    {
+      "query_id": "q-001",
+      "category": "keyword",
+      "query": "PostgreSQL tenant_id created_at",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-001-1",
+        "conv-001-2",
+        "conv-001-3",
+        "conv-001-4"
+      ],
+      "returned_ids": [
+        "conv-001-1",
+        "conv-001-2",
+        "conv-001-3",
+        "conv-001-4",
+        "conv-028-2"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 4.913499999995111,
+      "full_history_tokens": 12808,
+      "injected_tokens": 444,
+      "token_reduction": 0.9653341661461586,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-001",
+      "category": "keyword",
+      "query": "PostgreSQL tenant_id created_at",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-001-1",
+        "conv-001-2",
+        "conv-001-3",
+        "conv-001-4"
+      ],
+      "returned_ids": [
+        "conv-001-2",
+        "conv-001-1",
+        "conv-001-3",
+        "conv-001-4"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 1.9499000000068918,
+      "full_history_tokens": 12808,
+      "injected_tokens": 372,
+      "token_reduction": 0.9709556527170519,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-001",
+      "category": "keyword",
+      "query": "PostgreSQL tenant_id created_at",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-001-1",
+        "conv-001-2",
+        "conv-001-3",
+        "conv-001-4"
+      ],
+      "returned_ids": [
+        "conv-001-1",
+        "conv-001-2",
+        "conv-001-3",
+        "conv-001-4",
+        "conv-028-2"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 5.573099999994156,
+      "full_history_tokens": 12808,
+      "injected_tokens": 444,
+      "token_reduction": 0.9653341661461586,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-002",
+      "category": "semantic",
+      "query": "how can competing transactions avoid waiting on each other forever",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-002-1",
+        "conv-002-2",
+        "conv-002-3",
+        "conv-002-4"
+      ],
+      "returned_ids": [],
+      "hit_at_1": 0,
+      "hit_at_5": 0,
+      "recall_at_5": 0,
+      "precision_at_5": 0,
+      "reciprocal_rank": 0,
+      "latency_ms": 3.233699999997043,
+      "full_history_tokens": 12810,
+      "injected_tokens": 45,
+      "token_reduction": 0.9964871194379391,
+      "relevant_context_coverage": 0
+    },
+    {
+      "query_id": "q-002",
+      "category": "semantic",
+      "query": "how can competing transactions avoid waiting on each other forever",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-002-1",
+        "conv-002-2",
+        "conv-002-3",
+        "conv-002-4"
+      ],
+      "returned_ids": [
+        "conv-002-3",
+        "conv-002-2",
+        "conv-002-1",
+        "conv-002-4",
+        "conv-024-3"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 6.352200000008452,
+      "full_history_tokens": 12810,
+      "injected_tokens": 412,
+      "token_reduction": 0.9678376268540203,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-002",
+      "category": "semantic",
+      "query": "how can competing transactions avoid waiting on each other forever",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-002-1",
+        "conv-002-2",
+        "conv-002-3",
+        "conv-002-4"
+      ],
+      "returned_ids": [
+        "conv-002-3",
+        "conv-002-2",
+        "conv-002-1",
+        "conv-002-4",
+        "conv-024-3"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 5.730300000010175,
+      "full_history_tokens": 12810,
+      "injected_tokens": 412,
+      "token_reduction": 0.9678376268540203,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-003",
+      "category": "mixed",
+      "query": "Redis sessions eviction policy",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-003-1",
+        "conv-003-2",
+        "conv-003-3",
+        "conv-003-4"
+      ],
+      "returned_ids": [
+        "conv-003-2",
+        "conv-003-3",
+        "conv-003-1",
+        "conv-003-4",
+        "conv-050-3"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 5.496400000003632,
+      "full_history_tokens": 12805,
+      "injected_tokens": 411,
+      "token_reduction": 0.9679031628270207,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-003",
+      "category": "mixed",
+      "query": "Redis sessions eviction policy",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-003-1",
+        "conv-003-2",
+        "conv-003-3",
+        "conv-003-4"
+      ],
+      "returned_ids": [
+        "conv-003-3",
+        "conv-003-2",
+        "conv-003-4",
+        "conv-003-1",
+        "conv-050-3"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 4.846900000004098,
+      "full_history_tokens": 12805,
+      "injected_tokens": 411,
+      "token_reduction": 0.9679031628270207,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-003",
+      "category": "mixed",
+      "query": "Redis sessions eviction policy",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-003-1",
+        "conv-003-2",
+        "conv-003-3",
+        "conv-003-4"
+      ],
+      "returned_ids": [
+        "conv-003-2",
+        "conv-003-1",
+        "conv-003-3",
+        "conv-003-4"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 1.8723000000027241,
+      "full_history_tokens": 12805,
+      "injected_tokens": 337,
+      "token_reduction": 0.9736821554080437,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-004",
+      "category": "keyword",
+      "query": "Kafka commit offsets",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-004-1",
+        "conv-004-2",
+        "conv-004-3",
+        "conv-004-4"
+      ],
+      "returned_ids": [
+        "conv-004-2",
+        "conv-004-1",
+        "conv-004-4",
+        "conv-004-3"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 5.677100000000792,
+      "full_history_tokens": 12804,
+      "injected_tokens": 320,
+      "token_reduction": 0.9750078100593564,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-004",
+      "category": "keyword",
+      "query": "Kafka commit offsets",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-004-1",
+        "conv-004-2",
+        "conv-004-3",
+        "conv-004-4"
+      ],
+      "returned_ids": [
+        "conv-004-2",
+        "conv-004-1",
+        "conv-004-3",
+        "conv-004-4"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 2.832699999999022,
+      "full_history_tokens": 12804,
+      "injected_tokens": 320,
+      "token_reduction": 0.9750078100593564,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-004",
+      "category": "keyword",
+      "query": "Kafka commit offsets",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-004-1",
+        "conv-004-2",
+        "conv-004-3",
+        "conv-004-4"
+      ],
+      "returned_ids": [
+        "conv-004-2",
+        "conv-004-1",
+        "conv-004-4",
+        "conv-004-3"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 5.514599999994971,
+      "full_history_tokens": 12804,
+      "injected_tokens": 320,
+      "token_reduction": 0.9750078100593564,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-005",
+      "category": "semantic",
+      "query": "prevent container health checks from killing a slow starting service",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-005-1",
+        "conv-005-2",
+        "conv-005-3",
+        "conv-005-4"
+      ],
+      "returned_ids": [],
+      "hit_at_1": 0,
+      "hit_at_5": 0,
+      "recall_at_5": 0,
+      "precision_at_5": 0,
+      "reciprocal_rank": 0,
+      "latency_ms": 2.5997999999963213,
+      "full_history_tokens": 12810,
+      "injected_tokens": 45,
+      "token_reduction": 0.9964871194379391,
+      "relevant_context_coverage": 0
+    },
+    {
+      "query_id": "q-005",
+      "category": "semantic",
+      "query": "prevent container health checks from killing a slow starting service",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-005-1",
+        "conv-005-2",
+        "conv-005-3",
+        "conv-005-4"
+      ],
+      "returned_ids": [
+        "conv-029-1",
+        "conv-030-3",
+        "conv-021-3",
+        "conv-005-3",
+        "conv-030-1"
+      ],
+      "hit_at_1": 0,
+      "hit_at_5": 1,
+      "recall_at_5": 0.25,
+      "precision_at_5": 0.2,
+      "reciprocal_rank": 0.25,
+      "latency_ms": 5.583900000012363,
+      "full_history_tokens": 12810,
+      "injected_tokens": 408,
+      "token_reduction": 0.9681498829039813,
+      "relevant_context_coverage": 0.25
+    },
+    {
+      "query_id": "q-005",
+      "category": "semantic",
+      "query": "prevent container health checks from killing a slow starting service",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-005-1",
+        "conv-005-2",
+        "conv-005-3",
+        "conv-005-4"
+      ],
+      "returned_ids": [
+        "conv-029-1",
+        "conv-030-3",
+        "conv-021-3",
+        "conv-005-3",
+        "conv-030-1"
+      ],
+      "hit_at_1": 0,
+      "hit_at_5": 1,
+      "recall_at_5": 0.25,
+      "precision_at_5": 0.2,
+      "reciprocal_rank": 0.25,
+      "latency_ms": 5.608800000001793,
+      "full_history_tokens": 12810,
+      "injected_tokens": 408,
+      "token_reduction": 0.9681498829039813,
+      "relevant_context_coverage": 0.25
+    },
+    {
+      "query_id": "q-006",
+      "category": "mixed",
+      "query": "Docker cache dependencies source",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-006-1",
+        "conv-006-2",
+        "conv-006-3",
+        "conv-006-4"
+      ],
+      "returned_ids": [
+        "conv-006-3",
+        "conv-006-2",
+        "conv-006-1",
+        "conv-006-4",
+        "conv-018-4"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 5.2247000000061234,
+      "full_history_tokens": 12804,
+      "injected_tokens": 382,
+      "token_reduction": 0.9701655732583567,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-006",
+      "category": "mixed",
+      "query": "Docker cache dependencies source",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-006-1",
+        "conv-006-2",
+        "conv-006-3",
+        "conv-006-4"
+      ],
+      "returned_ids": [
+        "conv-006-3",
+        "conv-006-2",
+        "conv-006-1",
+        "conv-006-4",
+        "conv-018-4"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 5.368800000011106,
+      "full_history_tokens": 12804,
+      "injected_tokens": 382,
+      "token_reduction": 0.9701655732583567,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-006",
+      "category": "mixed",
+      "query": "Docker cache dependencies source",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-006-1",
+        "conv-006-2",
+        "conv-006-3",
+        "conv-006-4"
+      ],
+      "returned_ids": [],
+      "hit_at_1": 0,
+      "hit_at_5": 0,
+      "recall_at_5": 0,
+      "precision_at_5": 0,
+      "reciprocal_rank": 0,
+      "latency_ms": 2.643899999995483,
+      "full_history_tokens": 12804,
+      "injected_tokens": 39,
+      "token_reduction": 0.996954076850984,
+      "relevant_context_coverage": 0
+    },
+    {
+      "query_id": "q-007",
+      "category": "keyword",
+      "query": "certificate HTTPS renewal",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-007-1",
+        "conv-007-2",
+        "conv-007-3",
+        "conv-007-4"
+      ],
+      "returned_ids": [
+        "conv-007-3",
+        "conv-007-2",
+        "conv-007-4",
+        "conv-007-1",
+        "conv-009-4"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 5.0614000000059605,
+      "full_history_tokens": 12803,
+      "injected_tokens": 385,
+      "token_reduction": 0.9699289229086933,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-007",
+      "category": "keyword",
+      "query": "certificate HTTPS renewal",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-007-1",
+        "conv-007-2",
+        "conv-007-3",
+        "conv-007-4"
+      ],
+      "returned_ids": [
+        "conv-007-1",
+        "conv-007-2",
+        "conv-007-3",
+        "conv-007-4"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 1.9176000000006752,
+      "full_history_tokens": 12803,
+      "injected_tokens": 307,
+      "token_reduction": 0.9760212450206983,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-007",
+      "category": "keyword",
+      "query": "certificate HTTPS renewal",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-007-1",
+        "conv-007-2",
+        "conv-007-3",
+        "conv-007-4"
+      ],
+      "returned_ids": [
+        "conv-007-3",
+        "conv-007-2",
+        "conv-007-1",
+        "conv-007-4",
+        "conv-009-4"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 5.442300000009709,
+      "full_history_tokens": 12803,
+      "injected_tokens": 385,
+      "token_reduction": 0.9699289229086933,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-008",
+      "category": "semantic",
+      "query": "login provider rejects callback address mismatch",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-008-1",
+        "conv-008-2",
+        "conv-008-3",
+        "conv-008-4"
+      ],
+      "returned_ids": [],
+      "hit_at_1": 0,
+      "hit_at_5": 0,
+      "recall_at_5": 0,
+      "precision_at_5": 0,
+      "reciprocal_rank": 0,
+      "latency_ms": 2.067300000009709,
+      "full_history_tokens": 12808,
+      "injected_tokens": 43,
+      "token_reduction": 0.9966427232979388,
+      "relevant_context_coverage": 0
+    },
+    {
+      "query_id": "q-008",
+      "category": "semantic",
+      "query": "login provider rejects callback address mismatch",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-008-1",
+        "conv-008-2",
+        "conv-008-3",
+        "conv-008-4"
+      ],
+      "returned_ids": [
+        "conv-008-2",
+        "conv-008-3",
+        "conv-008-1",
+        "conv-008-4",
+        "conv-028-2"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 6.630199999999604,
+      "full_history_tokens": 12808,
+      "injected_tokens": 396,
+      "token_reduction": 0.9690818238600875,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-008",
+      "category": "semantic",
+      "query": "login provider rejects callback address mismatch",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-008-1",
+        "conv-008-2",
+        "conv-008-3",
+        "conv-008-4"
+      ],
+      "returned_ids": [
+        "conv-008-2",
+        "conv-008-3",
+        "conv-008-1",
+        "conv-008-4",
+        "conv-028-2"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 6.065400000006775,
+      "full_history_tokens": 12808,
+      "injected_tokens": 396,
+      "token_reduction": 0.9690818238600875,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-009",
+      "category": "mixed",
+      "query": "JWT key rotation revoke",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-009-1",
+        "conv-009-2",
+        "conv-009-3",
+        "conv-009-4"
+      ],
+      "returned_ids": [
+        "conv-009-3",
+        "conv-009-1",
+        "conv-009-2",
+        "conv-009-4",
+        "conv-014-3"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 6.4165999999968335,
+      "full_history_tokens": 12805,
+      "injected_tokens": 420,
+      "token_reduction": 0.9672003123779773,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-009",
+      "category": "mixed",
+      "query": "JWT key rotation revoke",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-009-1",
+        "conv-009-2",
+        "conv-009-3",
+        "conv-009-4"
+      ],
+      "returned_ids": [
+        "conv-009-3",
+        "conv-009-1",
+        "conv-009-2",
+        "conv-009-4",
+        "conv-014-3"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 5.494699999995646,
+      "full_history_tokens": 12805,
+      "injected_tokens": 420,
+      "token_reduction": 0.9672003123779773,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-009",
+      "category": "mixed",
+      "query": "JWT key rotation revoke",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-009-1",
+        "conv-009-2",
+        "conv-009-3",
+        "conv-009-4"
+      ],
+      "returned_ids": [],
+      "hit_at_1": 0,
+      "hit_at_5": 0,
+      "recall_at_5": 0,
+      "precision_at_5": 0,
+      "reciprocal_rank": 0,
+      "latency_ms": 3.221000000005006,
+      "full_history_tokens": 12805,
+      "injected_tokens": 40,
+      "token_reduction": 0.996876220226474,
+      "relevant_context_coverage": 0
+    },
+    {
+      "query_id": "q-010",
+      "category": "keyword",
+      "query": "CSRF SameSite tokens",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-010-1",
+        "conv-010-2",
+        "conv-010-3",
+        "conv-010-4"
+      ],
+      "returned_ids": [
+        "conv-010-1",
+        "conv-010-4",
+        "conv-010-2",
+        "conv-010-3"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 5.146499999988009,
+      "full_history_tokens": 12805,
+      "injected_tokens": 321,
+      "token_reduction": 0.9749316673174542,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-010",
+      "category": "keyword",
+      "query": "CSRF SameSite tokens",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-010-1",
+        "conv-010-2",
+        "conv-010-3",
+        "conv-010-4"
+      ],
+      "returned_ids": [
+        "conv-010-2",
+        "conv-010-1",
+        "conv-010-3",
+        "conv-010-4"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 1.9994999999908032,
+      "full_history_tokens": 12805,
+      "injected_tokens": 321,
+      "token_reduction": 0.9749316673174542,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-010",
+      "category": "keyword",
+      "query": "CSRF SameSite tokens",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-010-1",
+        "conv-010-2",
+        "conv-010-3",
+        "conv-010-4"
+      ],
+      "returned_ids": [
+        "conv-010-1",
+        "conv-010-2",
+        "conv-010-4",
+        "conv-010-3"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 5.272400000001653,
+      "full_history_tokens": 12805,
+      "injected_tokens": 321,
+      "token_reduction": 0.9749316673174542,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-011",
+      "category": "semantic",
+      "query": "stop user submitted markup from running code in visitors browsers",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-011-1",
+        "conv-011-2",
+        "conv-011-3",
+        "conv-011-4"
+      ],
+      "returned_ids": [],
+      "hit_at_1": 0,
+      "hit_at_5": 0,
+      "recall_at_5": 0,
+      "precision_at_5": 0,
+      "reciprocal_rank": 0,
+      "latency_ms": 3.013699999995879,
+      "full_history_tokens": 12810,
+      "injected_tokens": 45,
+      "token_reduction": 0.9964871194379391,
+      "relevant_context_coverage": 0
+    },
+    {
+      "query_id": "q-011",
+      "category": "semantic",
+      "query": "stop user submitted markup from running code in visitors browsers",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-011-1",
+        "conv-011-2",
+        "conv-011-3",
+        "conv-011-4"
+      ],
+      "returned_ids": [
+        "conv-011-3",
+        "conv-011-1",
+        "conv-011-2",
+        "conv-011-4",
+        "conv-012-3"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 8.230299999995623,
+      "full_history_tokens": 12810,
+      "injected_tokens": 394,
+      "token_reduction": 0.9692427790788447,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-011",
+      "category": "semantic",
+      "query": "stop user submitted markup from running code in visitors browsers",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-011-1",
+        "conv-011-2",
+        "conv-011-3",
+        "conv-011-4"
+      ],
+      "returned_ids": [
+        "conv-011-3",
+        "conv-011-1",
+        "conv-011-2",
+        "conv-011-4",
+        "conv-012-3"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 5.6208000000042375,
+      "full_history_tokens": 12810,
+      "injected_tokens": 394,
+      "token_reduction": 0.9692427790788447,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-012",
+      "category": "mixed",
+      "query": "CORS OPTIONS allowed header",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-012-1",
+        "conv-012-2",
+        "conv-012-3",
+        "conv-012-4"
+      ],
+      "returned_ids": [
+        "conv-012-2",
+        "conv-012-1",
+        "conv-012-4",
+        "conv-012-3",
+        "conv-046-2"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 5.289199999999255,
+      "full_history_tokens": 12805,
+      "injected_tokens": 409,
+      "token_reduction": 0.968059351815697,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-012",
+      "category": "mixed",
+      "query": "CORS OPTIONS allowed header",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-012-1",
+        "conv-012-2",
+        "conv-012-3",
+        "conv-012-4"
+      ],
+      "returned_ids": [
+        "conv-012-2",
+        "conv-012-1",
+        "conv-012-4",
+        "conv-012-3",
+        "conv-046-2"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 5.25,
+      "full_history_tokens": 12805,
+      "injected_tokens": 409,
+      "token_reduction": 0.968059351815697,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-012",
+      "category": "mixed",
+      "query": "CORS OPTIONS allowed header",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-012-1",
+        "conv-012-2",
+        "conv-012-3",
+        "conv-012-4"
+      ],
+      "returned_ids": [
+        "conv-012-2",
+        "conv-012-1",
+        "conv-012-3",
+        "conv-012-4"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 2.39879999999539,
+      "full_history_tokens": 12805,
+      "injected_tokens": 345,
+      "token_reduction": 0.9730573994533386,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-013",
+      "category": "keyword",
+      "query": "React effect dependency loop",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-013-1",
+        "conv-013-2",
+        "conv-013-3",
+        "conv-013-4"
+      ],
+      "returned_ids": [
+        "conv-013-1",
+        "conv-013-2",
+        "conv-013-4",
+        "conv-013-3",
+        "conv-017-4"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 5.587999999988824,
+      "full_history_tokens": 12804,
+      "injected_tokens": 404,
+      "token_reduction": 0.9684473601999375,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-013",
+      "category": "keyword",
+      "query": "React effect dependency loop",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-013-1",
+        "conv-013-2",
+        "conv-013-3",
+        "conv-013-4"
+      ],
+      "returned_ids": [],
+      "hit_at_1": 0,
+      "hit_at_5": 0,
+      "recall_at_5": 0,
+      "precision_at_5": 0,
+      "reciprocal_rank": 0,
+      "latency_ms": 2.368300000001909,
+      "full_history_tokens": 12804,
+      "injected_tokens": 39,
+      "token_reduction": 0.996954076850984,
+      "relevant_context_coverage": 0
+    },
+    {
+      "query_id": "q-013",
+      "category": "keyword",
+      "query": "React effect dependency loop",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-013-1",
+        "conv-013-2",
+        "conv-013-3",
+        "conv-013-4"
+      ],
+      "returned_ids": [
+        "conv-013-1",
+        "conv-013-2",
+        "conv-013-4",
+        "conv-013-3",
+        "conv-017-4"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 5.399000000004889,
+      "full_history_tokens": 12804,
+      "injected_tokens": 404,
+      "token_reduction": 0.9684473601999375,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-014",
+      "category": "semantic",
+      "query": "preserve form state when rearranging rows",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-014-1",
+        "conv-014-2",
+        "conv-014-3",
+        "conv-014-4"
+      ],
+      "returned_ids": [],
+      "hit_at_1": 0,
+      "hit_at_5": 0,
+      "recall_at_5": 0,
+      "precision_at_5": 0,
+      "reciprocal_rank": 0,
+      "latency_ms": 1.957299999994575,
+      "full_history_tokens": 12809,
+      "injected_tokens": 44,
+      "token_reduction": 0.996564915293934,
+      "relevant_context_coverage": 0
+    },
+    {
+      "query_id": "q-014",
+      "category": "semantic",
+      "query": "preserve form state when rearranging rows",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-014-1",
+        "conv-014-2",
+        "conv-014-3",
+        "conv-014-4"
+      ],
+      "returned_ids": [
+        "conv-023-2",
+        "conv-023-1",
+        "conv-023-4",
+        "conv-014-2",
+        "conv-023-3"
+      ],
+      "hit_at_1": 0,
+      "hit_at_5": 1,
+      "recall_at_5": 0.25,
+      "precision_at_5": 0.2,
+      "reciprocal_rank": 0.25,
+      "latency_ms": 6.346199999999953,
+      "full_history_tokens": 12809,
+      "injected_tokens": 388,
+      "token_reduction": 0.969708798501054,
+      "relevant_context_coverage": 0.25
+    },
+    {
+      "query_id": "q-014",
+      "category": "semantic",
+      "query": "preserve form state when rearranging rows",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-014-1",
+        "conv-014-2",
+        "conv-014-3",
+        "conv-014-4"
+      ],
+      "returned_ids": [
+        "conv-023-2",
+        "conv-023-1",
+        "conv-023-4",
+        "conv-014-2",
+        "conv-023-3"
+      ],
+      "hit_at_1": 0,
+      "hit_at_5": 1,
+      "recall_at_5": 0.25,
+      "precision_at_5": 0.2,
+      "reciprocal_rank": 0.25,
+      "latency_ms": 5.82029999999213,
+      "full_history_tokens": 12809,
+      "injected_tokens": 388,
+      "token_reduction": 0.969708798501054,
+      "relevant_context_coverage": 0.25
+    },
+    {
+      "query_id": "q-015",
+      "category": "mixed",
+      "query": "TypeScript union type guard",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-015-1",
+        "conv-015-2",
+        "conv-015-3",
+        "conv-015-4"
+      ],
+      "returned_ids": [
+        "conv-015-1",
+        "conv-015-2",
+        "conv-015-4",
+        "conv-015-3",
+        "conv-010-4"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 4.974300000001676,
+      "full_history_tokens": 12803,
+      "injected_tokens": 366,
+      "token_reduction": 0.9714129500898226,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-015",
+      "category": "mixed",
+      "query": "TypeScript union type guard",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-015-1",
+        "conv-015-2",
+        "conv-015-3",
+        "conv-015-4"
+      ],
+      "returned_ids": [
+        "conv-015-1",
+        "conv-015-2",
+        "conv-015-4",
+        "conv-015-3",
+        "conv-010-4"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 4.932700000004843,
+      "full_history_tokens": 12803,
+      "injected_tokens": 366,
+      "token_reduction": 0.9714129500898226,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-015",
+      "category": "mixed",
+      "query": "TypeScript union type guard",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-015-1",
+        "conv-015-2",
+        "conv-015-3",
+        "conv-015-4"
+      ],
+      "returned_ids": [],
+      "hit_at_1": 0,
+      "hit_at_5": 0,
+      "recall_at_5": 0,
+      "precision_at_5": 0,
+      "reciprocal_rank": 0,
+      "latency_ms": 2.385500000003958,
+      "full_history_tokens": 12803,
+      "injected_tokens": 38,
+      "token_reduction": 0.9970319456377411,
+      "relevant_context_coverage": 0
+    },
+    {
+      "query_id": "q-016",
+      "category": "keyword",
+      "query": "JavaScript event loop worker",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-016-1",
+        "conv-016-2",
+        "conv-016-3",
+        "conv-016-4"
+      ],
+      "returned_ids": [
+        "conv-016-1",
+        "conv-016-2",
+        "conv-016-4",
+        "conv-016-3",
+        "conv-017-1"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 4.591800000009243,
+      "full_history_tokens": 12803,
+      "injected_tokens": 386,
+      "token_reduction": 0.9698508162149496,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-016",
+      "category": "keyword",
+      "query": "JavaScript event loop worker",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-016-1",
+        "conv-016-2",
+        "conv-016-3",
+        "conv-016-4"
+      ],
+      "returned_ids": [],
+      "hit_at_1": 0,
+      "hit_at_5": 0,
+      "recall_at_5": 0,
+      "precision_at_5": 0,
+      "reciprocal_rank": 0,
+      "latency_ms": 2.1825000000098953,
+      "full_history_tokens": 12803,
+      "injected_tokens": 38,
+      "token_reduction": 0.9970319456377411,
+      "relevant_context_coverage": 0
+    },
+    {
+      "query_id": "q-016",
+      "category": "keyword",
+      "query": "JavaScript event loop worker",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-016-1",
+        "conv-016-2",
+        "conv-016-3",
+        "conv-016-4"
+      ],
+      "returned_ids": [
+        "conv-016-1",
+        "conv-016-2",
+        "conv-016-4",
+        "conv-016-3",
+        "conv-017-1"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 5.142099999997299,
+      "full_history_tokens": 12803,
+      "injected_tokens": 386,
+      "token_reduction": 0.9698508162149496,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-017",
+      "category": "semantic",
+      "query": "avoid blocking other coroutines during a slow synchronous call",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-017-1",
+        "conv-017-2",
+        "conv-017-3",
+        "conv-017-4"
+      ],
+      "returned_ids": [],
+      "hit_at_1": 0,
+      "hit_at_5": 0,
+      "recall_at_5": 0,
+      "precision_at_5": 0,
+      "reciprocal_rank": 0,
+      "latency_ms": 2.452499999999418,
+      "full_history_tokens": 12811,
+      "injected_tokens": 46,
+      "token_reduction": 0.9964093357271095,
+      "relevant_context_coverage": 0
+    },
+    {
+      "query_id": "q-017",
+      "category": "semantic",
+      "query": "avoid blocking other coroutines during a slow synchronous call",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-017-1",
+        "conv-017-2",
+        "conv-017-3",
+        "conv-017-4"
+      ],
+      "returned_ids": [
+        "conv-017-2",
+        "conv-017-1",
+        "conv-017-3",
+        "conv-017-4",
+        "conv-016-1"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 6.471499999999651,
+      "full_history_tokens": 12811,
+      "injected_tokens": 415,
+      "token_reduction": 0.9676059636250097,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-017",
+      "category": "semantic",
+      "query": "avoid blocking other coroutines during a slow synchronous call",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-017-1",
+        "conv-017-2",
+        "conv-017-3",
+        "conv-017-4"
+      ],
+      "returned_ids": [
+        "conv-017-2",
+        "conv-017-1",
+        "conv-017-3",
+        "conv-017-4",
+        "conv-016-1"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 5.864799999995739,
+      "full_history_tokens": 12811,
+      "injected_tokens": 415,
+      "token_reduction": 0.9676059636250097,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-018",
+      "category": "mixed",
+      "query": "Python cache memory profiler",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-018-1",
+        "conv-018-2",
+        "conv-018-3",
+        "conv-018-4"
+      ],
+      "returned_ids": [
+        "conv-018-2",
+        "conv-018-1",
+        "conv-018-3",
+        "conv-018-4",
+        "conv-003-1"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 5.434800000002724,
+      "full_history_tokens": 12802,
+      "injected_tokens": 404,
+      "token_reduction": 0.9684424308701766,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-018",
+      "category": "mixed",
+      "query": "Python cache memory profiler",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-018-1",
+        "conv-018-2",
+        "conv-018-3",
+        "conv-018-4"
+      ],
+      "returned_ids": [
+        "conv-018-2",
+        "conv-018-1",
+        "conv-018-3",
+        "conv-018-4",
+        "conv-003-1"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 5.097000000008848,
+      "full_history_tokens": 12802,
+      "injected_tokens": 404,
+      "token_reduction": 0.9684424308701766,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-018",
+      "category": "mixed",
+      "query": "Python cache memory profiler",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-018-1",
+        "conv-018-2",
+        "conv-018-3",
+        "conv-018-4"
+      ],
+      "returned_ids": [
+        "conv-018-2",
+        "conv-018-1",
+        "conv-018-3",
+        "conv-018-4"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 3.6864999999961583,
+      "full_history_tokens": 12802,
+      "injected_tokens": 330,
+      "token_reduction": 0.9742227776909858,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-019",
+      "category": "keyword",
+      "query": "Go context cancellation goroutine",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-019-1",
+        "conv-019-2",
+        "conv-019-3",
+        "conv-019-4"
+      ],
+      "returned_ids": [
+        "conv-019-1",
+        "conv-019-2",
+        "conv-019-3",
+        "conv-019-4",
+        "conv-049-2"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 5.500800000008894,
+      "full_history_tokens": 12805,
+      "injected_tokens": 416,
+      "token_reduction": 0.9675126903553299,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-019",
+      "category": "keyword",
+      "query": "Go context cancellation goroutine",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-019-1",
+        "conv-019-2",
+        "conv-019-3",
+        "conv-019-4"
+      ],
+      "returned_ids": [
+        "conv-019-2",
+        "conv-019-1",
+        "conv-019-3",
+        "conv-019-4"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 2.441500000000815,
+      "full_history_tokens": 12805,
+      "injected_tokens": 349,
+      "token_reduction": 0.972745021475986,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-019",
+      "category": "keyword",
+      "query": "Go context cancellation goroutine",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-019-1",
+        "conv-019-2",
+        "conv-019-3",
+        "conv-019-4"
+      ],
+      "returned_ids": [
+        "conv-019-1",
+        "conv-019-2",
+        "conv-019-3",
+        "conv-019-4",
+        "conv-049-2"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 5.924800000007963,
+      "full_history_tokens": 12805,
+      "injected_tokens": 416,
+      "token_reduction": 0.9675126903553299,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-020",
+      "category": "semantic",
+      "query": "fix a reference pointing at data destroyed when a function returns",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-020-1",
+        "conv-020-2",
+        "conv-020-3",
+        "conv-020-4"
+      ],
+      "returned_ids": [],
+      "hit_at_1": 0,
+      "hit_at_5": 0,
+      "recall_at_5": 0,
+      "precision_at_5": 0,
+      "reciprocal_rank": 0,
+      "latency_ms": 2.8561999999947147,
+      "full_history_tokens": 12812,
+      "injected_tokens": 47,
+      "token_reduction": 0.9963315641586014,
+      "relevant_context_coverage": 0
+    },
+    {
+      "query_id": "q-020",
+      "category": "semantic",
+      "query": "fix a reference pointing at data destroyed when a function returns",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-020-1",
+        "conv-020-2",
+        "conv-020-3",
+        "conv-020-4"
+      ],
+      "returned_ids": [
+        "conv-020-2",
+        "conv-020-1",
+        "conv-020-3",
+        "conv-020-4",
+        "conv-014-2"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 6.8523000000132015,
+      "full_history_tokens": 12812,
+      "injected_tokens": 399,
+      "token_reduction": 0.9688573212613175,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-020",
+      "category": "semantic",
+      "query": "fix a reference pointing at data destroyed when a function returns",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-020-1",
+        "conv-020-2",
+        "conv-020-3",
+        "conv-020-4"
+      ],
+      "returned_ids": [
+        "conv-020-2",
+        "conv-020-1",
+        "conv-020-3",
+        "conv-020-4",
+        "conv-014-2"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 5.015499999994063,
+      "full_history_tokens": 12812,
+      "injected_tokens": 399,
+      "token_reduction": 0.9688573212613175,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-021",
+      "category": "mixed",
+      "query": "Java GC pause heap",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-021-1",
+        "conv-021-2",
+        "conv-021-3",
+        "conv-021-4"
+      ],
+      "returned_ids": [
+        "conv-021-2",
+        "conv-021-1",
+        "conv-021-3",
+        "conv-021-4",
+        "conv-017-2"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 5.257299999997485,
+      "full_history_tokens": 12804,
+      "injected_tokens": 411,
+      "token_reduction": 0.967900656044986,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-021",
+      "category": "mixed",
+      "query": "Java GC pause heap",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-021-1",
+        "conv-021-2",
+        "conv-021-3",
+        "conv-021-4"
+      ],
+      "returned_ids": [
+        "conv-021-2",
+        "conv-021-1",
+        "conv-021-3",
+        "conv-021-4",
+        "conv-017-2"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 4.946700000000419,
+      "full_history_tokens": 12804,
+      "injected_tokens": 411,
+      "token_reduction": 0.967900656044986,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-021",
+      "category": "mixed",
+      "query": "Java GC pause heap",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-021-1",
+        "conv-021-2",
+        "conv-021-3",
+        "conv-021-4"
+      ],
+      "returned_ids": [
+        "conv-021-1",
+        "conv-021-2",
+        "conv-021-3",
+        "conv-021-4"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 2.218399999997928,
+      "full_history_tokens": 12804,
+      "injected_tokens": 336,
+      "token_reduction": 0.9737582005623243,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-022",
+      "category": "keyword",
+      "query": "HTTP 429 Retry-After",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-022-1",
+        "conv-022-2",
+        "conv-022-3",
+        "conv-022-4"
+      ],
+      "returned_ids": [
+        "conv-022-2",
+        "conv-022-1",
+        "conv-022-3",
+        "conv-022-4",
+        "conv-047-2"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 6.352400000003399,
+      "full_history_tokens": 12806,
+      "injected_tokens": 380,
+      "token_reduction": 0.9703264094955489,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-022",
+      "category": "keyword",
+      "query": "HTTP 429 Retry-After",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-022-1",
+        "conv-022-2",
+        "conv-022-3",
+        "conv-022-4"
+      ],
+      "returned_ids": [
+        "conv-022-2",
+        "conv-022-3",
+        "conv-022-1",
+        "conv-022-4"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 2.3135000000038417,
+      "full_history_tokens": 12806,
+      "injected_tokens": 314,
+      "token_reduction": 0.9754802436357958,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-022",
+      "category": "keyword",
+      "query": "HTTP 429 Retry-After",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-022-1",
+        "conv-022-2",
+        "conv-022-3",
+        "conv-022-4"
+      ],
+      "returned_ids": [
+        "conv-022-2",
+        "conv-022-1",
+        "conv-022-3",
+        "conv-022-4",
+        "conv-047-2"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 5.723499999992782,
+      "full_history_tokens": 12806,
+      "injected_tokens": 380,
+      "token_reduction": 0.9703264094955489,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-023",
+      "category": "semantic",
+      "query": "avoid repeated items when paging a changing data set",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-023-1",
+        "conv-023-2",
+        "conv-023-3",
+        "conv-023-4"
+      ],
+      "returned_ids": [],
+      "hit_at_1": 0,
+      "hit_at_5": 0,
+      "recall_at_5": 0,
+      "precision_at_5": 0,
+      "reciprocal_rank": 0,
+      "latency_ms": 2.0258000000030734,
+      "full_history_tokens": 12809,
+      "injected_tokens": 44,
+      "token_reduction": 0.996564915293934,
+      "relevant_context_coverage": 0
+    },
+    {
+      "query_id": "q-023",
+      "category": "semantic",
+      "query": "avoid repeated items when paging a changing data set",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-023-1",
+        "conv-023-2",
+        "conv-023-3",
+        "conv-023-4"
+      ],
+      "returned_ids": [
+        "conv-023-2",
+        "conv-023-1",
+        "conv-023-3",
+        "conv-023-4",
+        "conv-014-2"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 5.264899999994668,
+      "full_history_tokens": 12809,
+      "injected_tokens": 388,
+      "token_reduction": 0.969708798501054,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-023",
+      "category": "semantic",
+      "query": "avoid repeated items when paging a changing data set",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-023-1",
+        "conv-023-2",
+        "conv-023-3",
+        "conv-023-4"
+      ],
+      "returned_ids": [
+        "conv-023-2",
+        "conv-023-1",
+        "conv-023-3",
+        "conv-023-4",
+        "conv-014-2"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 4.934599999993225,
+      "full_history_tokens": 12809,
+      "injected_tokens": 388,
+      "token_reduction": 0.969708798501054,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-024",
+      "category": "mixed",
+      "query": "payment retry idempotency key",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-024-1",
+        "conv-024-2",
+        "conv-024-3",
+        "conv-024-4"
+      ],
+      "returned_ids": [
+        "conv-024-3",
+        "conv-024-2",
+        "conv-024-1",
+        "conv-024-4",
+        "conv-002-3"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 5.927700000000186,
+      "full_history_tokens": 12805,
+      "injected_tokens": 380,
+      "token_reduction": 0.9703240921515033,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-024",
+      "category": "mixed",
+      "query": "payment retry idempotency key",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-024-1",
+        "conv-024-2",
+        "conv-024-3",
+        "conv-024-4"
+      ],
+      "returned_ids": [
+        "conv-024-3",
+        "conv-024-2",
+        "conv-024-1",
+        "conv-024-4",
+        "conv-002-3"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 5.167699999990873,
+      "full_history_tokens": 12805,
+      "injected_tokens": 380,
+      "token_reduction": 0.9703240921515033,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-024",
+      "category": "mixed",
+      "query": "payment retry idempotency key",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-024-1",
+        "conv-024-2",
+        "conv-024-3",
+        "conv-024-4"
+      ],
+      "returned_ids": [],
+      "hit_at_1": 0,
+      "hit_at_5": 0,
+      "recall_at_5": 0,
+      "precision_at_5": 0,
+      "reciprocal_rank": 0,
+      "latency_ms": 2.4329999999899883,
+      "full_history_tokens": 12805,
+      "injected_tokens": 40,
+      "token_reduction": 0.996876220226474,
+      "relevant_context_coverage": 0
+    },
+    {
+      "query_id": "q-025",
+      "category": "keyword",
+      "query": "GraphQL resolver batch loader",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-025-1",
+        "conv-025-2",
+        "conv-025-3",
+        "conv-025-4"
+      ],
+      "returned_ids": [
+        "conv-025-1",
+        "conv-025-2",
+        "conv-025-4",
+        "conv-025-3",
+        "conv-032-1"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 6.38749999999709,
+      "full_history_tokens": 12807,
+      "injected_tokens": 395,
+      "token_reduction": 0.9691574919965644,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-025",
+      "category": "keyword",
+      "query": "GraphQL resolver batch loader",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-025-1",
+        "conv-025-2",
+        "conv-025-3",
+        "conv-025-4"
+      ],
+      "returned_ids": [
+        "conv-025-2",
+        "conv-025-1",
+        "conv-025-3",
+        "conv-025-4"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 2.312000000005355,
+      "full_history_tokens": 12807,
+      "injected_tokens": 315,
+      "token_reduction": 0.9754040758959944,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-025",
+      "category": "keyword",
+      "query": "GraphQL resolver batch loader",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-025-1",
+        "conv-025-2",
+        "conv-025-3",
+        "conv-025-4"
+      ],
+      "returned_ids": [
+        "conv-025-1",
+        "conv-025-2",
+        "conv-025-4",
+        "conv-025-3",
+        "conv-032-1"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 5.903800000000047,
+      "full_history_tokens": 12807,
+      "injected_tokens": 395,
+      "token_reduction": 0.9691574919965644,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-026",
+      "category": "semantic",
+      "query": "make browsers fetch a changed stylesheet without disabling all caching",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-026-1",
+        "conv-026-2",
+        "conv-026-3",
+        "conv-026-4"
+      ],
+      "returned_ids": [],
+      "hit_at_1": 0,
+      "hit_at_5": 0,
+      "recall_at_5": 0,
+      "precision_at_5": 0,
+      "reciprocal_rank": 0,
+      "latency_ms": 1.9985999999917112,
+      "full_history_tokens": 12814,
+      "injected_tokens": 49,
+      "token_reduction": 0.9961760574371781,
+      "relevant_context_coverage": 0
+    },
+    {
+      "query_id": "q-026",
+      "category": "semantic",
+      "query": "make browsers fetch a changed stylesheet without disabling all caching",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-026-1",
+        "conv-026-2",
+        "conv-026-3",
+        "conv-026-4"
+      ],
+      "returned_ids": [
+        "conv-011-2",
+        "conv-011-1",
+        "conv-040-2",
+        "conv-011-3",
+        "conv-040-1"
+      ],
+      "hit_at_1": 0,
+      "hit_at_5": 0,
+      "recall_at_5": 0,
+      "precision_at_5": 0,
+      "reciprocal_rank": 0,
+      "latency_ms": 6.238200000007055,
+      "full_history_tokens": 12814,
+      "injected_tokens": 399,
+      "token_reduction": 0.9688621819884501,
+      "relevant_context_coverage": 0
+    },
+    {
+      "query_id": "q-026",
+      "category": "semantic",
+      "query": "make browsers fetch a changed stylesheet without disabling all caching",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-026-1",
+        "conv-026-2",
+        "conv-026-3",
+        "conv-026-4"
+      ],
+      "returned_ids": [
+        "conv-011-2",
+        "conv-011-1",
+        "conv-040-2",
+        "conv-011-3",
+        "conv-040-1"
+      ],
+      "hit_at_1": 0,
+      "hit_at_5": 0,
+      "recall_at_5": 0,
+      "precision_at_5": 0,
+      "reciprocal_rank": 0,
+      "latency_ms": 5.250499999994645,
+      "full_history_tokens": 12814,
+      "injected_tokens": 399,
+      "token_reduction": 0.9688621819884501,
+      "relevant_context_coverage": 0
+    },
+    {
+      "query_id": "q-027",
+      "category": "mixed",
+      "query": "CDN stale cache purge",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-027-1",
+        "conv-027-2",
+        "conv-027-3",
+        "conv-027-4"
+      ],
+      "returned_ids": [
+        "conv-027-2",
+        "conv-027-3",
+        "conv-027-1",
+        "conv-027-4",
+        "conv-003-3"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 4.762199999997392,
+      "full_history_tokens": 12804,
+      "injected_tokens": 402,
+      "token_reduction": 0.9686035613870665,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-027",
+      "category": "mixed",
+      "query": "CDN stale cache purge",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-027-1",
+        "conv-027-2",
+        "conv-027-3",
+        "conv-027-4"
+      ],
+      "returned_ids": [
+        "conv-027-2",
+        "conv-027-3",
+        "conv-027-1",
+        "conv-027-4",
+        "conv-003-3"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 4.501399999993737,
+      "full_history_tokens": 12804,
+      "injected_tokens": 402,
+      "token_reduction": 0.9686035613870665,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-027",
+      "category": "mixed",
+      "query": "CDN stale cache purge",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-027-1",
+        "conv-027-2",
+        "conv-027-3",
+        "conv-027-4"
+      ],
+      "returned_ids": [
+        "conv-027-2",
+        "conv-027-1",
+        "conv-027-3",
+        "conv-027-4"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 2.243799999996554,
+      "full_history_tokens": 12804,
+      "injected_tokens": 328,
+      "token_reduction": 0.9743830053108403,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-028",
+      "category": "keyword",
+      "query": "DNS TTL resolver",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-028-1",
+        "conv-028-2",
+        "conv-028-3",
+        "conv-028-4"
+      ],
+      "returned_ids": [
+        "conv-028-1",
+        "conv-028-3",
+        "conv-028-4",
+        "conv-028-2",
+        "conv-027-3"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 5.122399999992922,
+      "full_history_tokens": 12802,
+      "injected_tokens": 398,
+      "token_reduction": 0.9689111076394313,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-028",
+      "category": "keyword",
+      "query": "DNS TTL resolver",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-028-1",
+        "conv-028-2",
+        "conv-028-3",
+        "conv-028-4"
+      ],
+      "returned_ids": [
+        "conv-028-2",
+        "conv-028-1",
+        "conv-028-3",
+        "conv-028-4"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 2.4082000000053085,
+      "full_history_tokens": 12802,
+      "injected_tokens": 326,
+      "token_reduction": 0.9745352288704889,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-028",
+      "category": "keyword",
+      "query": "DNS TTL resolver",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-028-1",
+        "conv-028-2",
+        "conv-028-3",
+        "conv-028-4"
+      ],
+      "returned_ids": [
+        "conv-028-1",
+        "conv-028-2",
+        "conv-028-3",
+        "conv-028-4",
+        "conv-027-3"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 4.820700000011129,
+      "full_history_tokens": 12802,
+      "injected_tokens": 398,
+      "token_reduction": 0.9689111076394313,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-029",
+      "category": "semantic",
+      "query": "route traffic away from an unhealthy server automatically",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-029-1",
+        "conv-029-2",
+        "conv-029-3",
+        "conv-029-4"
+      ],
+      "returned_ids": [],
+      "hit_at_1": 0,
+      "hit_at_5": 0,
+      "recall_at_5": 0,
+      "precision_at_5": 0,
+      "reciprocal_rank": 0,
+      "latency_ms": 1.9795999999914784,
+      "full_history_tokens": 12808,
+      "injected_tokens": 43,
+      "token_reduction": 0.9966427232979388,
+      "relevant_context_coverage": 0
+    },
+    {
+      "query_id": "q-029",
+      "category": "semantic",
+      "query": "route traffic away from an unhealthy server automatically",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-029-1",
+        "conv-029-2",
+        "conv-029-3",
+        "conv-029-4"
+      ],
+      "returned_ids": [
+        "conv-047-3",
+        "conv-028-3",
+        "conv-047-1",
+        "conv-047-2",
+        "conv-022-3"
+      ],
+      "hit_at_1": 0,
+      "hit_at_5": 0,
+      "recall_at_5": 0,
+      "precision_at_5": 0,
+      "reciprocal_rank": 0,
+      "latency_ms": 6.032399999996414,
+      "full_history_tokens": 12808,
+      "injected_tokens": 381,
+      "token_reduction": 0.9702529668956902,
+      "relevant_context_coverage": 0
+    },
+    {
+      "query_id": "q-029",
+      "category": "semantic",
+      "query": "route traffic away from an unhealthy server automatically",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-029-1",
+        "conv-029-2",
+        "conv-029-3",
+        "conv-029-4"
+      ],
+      "returned_ids": [
+        "conv-047-3",
+        "conv-028-3",
+        "conv-047-1",
+        "conv-047-2",
+        "conv-022-3"
+      ],
+      "hit_at_1": 0,
+      "hit_at_5": 0,
+      "recall_at_5": 0,
+      "precision_at_5": 0,
+      "reciprocal_rank": 0,
+      "latency_ms": 5.244800000000396,
+      "full_history_tokens": 12808,
+      "injected_tokens": 381,
+      "token_reduction": 0.9702529668956902,
+      "relevant_context_coverage": 0
+    },
+    {
+      "query_id": "q-030",
+      "category": "mixed",
+      "query": "distributed trace spans latency",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-030-1",
+        "conv-030-2",
+        "conv-030-3",
+        "conv-030-4"
+      ],
+      "returned_ids": [
+        "conv-030-3",
+        "conv-030-4",
+        "conv-030-2",
+        "conv-030-1",
+        "conv-026-2"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 6.975699999995413,
+      "full_history_tokens": 12805,
+      "injected_tokens": 397,
+      "token_reduction": 0.9689964857477548,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-030",
+      "category": "mixed",
+      "query": "distributed trace spans latency",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-030-1",
+        "conv-030-2",
+        "conv-030-3",
+        "conv-030-4"
+      ],
+      "returned_ids": [
+        "conv-030-3",
+        "conv-030-4",
+        "conv-030-2",
+        "conv-030-1",
+        "conv-026-2"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 4.892200000002049,
+      "full_history_tokens": 12805,
+      "injected_tokens": 397,
+      "token_reduction": 0.9689964857477548,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-030",
+      "category": "mixed",
+      "query": "distributed trace spans latency",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-030-1",
+        "conv-030-2",
+        "conv-030-3",
+        "conv-030-4"
+      ],
+      "returned_ids": [],
+      "hit_at_1": 0,
+      "hit_at_5": 0,
+      "recall_at_5": 0,
+      "precision_at_5": 0,
+      "reciprocal_rank": 0,
+      "latency_ms": 2.3888000000006286,
+      "full_history_tokens": 12805,
+      "injected_tokens": 40,
+      "token_reduction": 0.996876220226474,
+      "relevant_context_coverage": 0
+    },
+    {
+      "query_id": "q-031",
+      "category": "keyword",
+      "query": "Prometheus alert for duration",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-031-1",
+        "conv-031-2",
+        "conv-031-3",
+        "conv-031-4"
+      ],
+      "returned_ids": [
+        "conv-050-1",
+        "conv-031-2",
+        "conv-050-2",
+        "conv-031-1",
+        "conv-031-3"
+      ],
+      "hit_at_1": 0,
+      "hit_at_5": 1,
+      "recall_at_5": 0.75,
+      "precision_at_5": 0.6,
+      "reciprocal_rank": 0.5,
+      "latency_ms": 5.041700000001583,
+      "full_history_tokens": 12806,
+      "injected_tokens": 399,
+      "token_reduction": 0.9688427299703264,
+      "relevant_context_coverage": 0.75
+    },
+    {
+      "query_id": "q-031",
+      "category": "keyword",
+      "query": "Prometheus alert for duration",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-031-1",
+        "conv-031-2",
+        "conv-031-3",
+        "conv-031-4"
+      ],
+      "returned_ids": [],
+      "hit_at_1": 0,
+      "hit_at_5": 0,
+      "recall_at_5": 0,
+      "precision_at_5": 0,
+      "reciprocal_rank": 0,
+      "latency_ms": 1.8766000000032363,
+      "full_history_tokens": 12806,
+      "injected_tokens": 41,
+      "token_reduction": 0.9967983757613619,
+      "relevant_context_coverage": 0
+    },
+    {
+      "query_id": "q-031",
+      "category": "keyword",
+      "query": "Prometheus alert for duration",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-031-1",
+        "conv-031-2",
+        "conv-031-3",
+        "conv-031-4"
+      ],
+      "returned_ids": [
+        "conv-050-1",
+        "conv-031-2",
+        "conv-050-2",
+        "conv-031-1",
+        "conv-031-3"
+      ],
+      "hit_at_1": 0,
+      "hit_at_5": 1,
+      "recall_at_5": 0.75,
+      "precision_at_5": 0.6,
+      "reciprocal_rank": 0.5,
+      "latency_ms": 6.139400000000023,
+      "full_history_tokens": 12806,
+      "injected_tokens": 399,
+      "token_reduction": 0.9688427299703264,
+      "relevant_context_coverage": 0.75
+    },
+    {
+      "query_id": "q-032",
+      "category": "semantic",
+      "query": "change a table safely while old and new application versions run together",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-032-1",
+        "conv-032-2",
+        "conv-032-3",
+        "conv-032-4"
+      ],
+      "returned_ids": [],
+      "hit_at_1": 0,
+      "hit_at_5": 0,
+      "recall_at_5": 0,
+      "precision_at_5": 0,
+      "reciprocal_rank": 0,
+      "latency_ms": 2.561699999991106,
+      "full_history_tokens": 12812,
+      "injected_tokens": 47,
+      "token_reduction": 0.9963315641586014,
+      "relevant_context_coverage": 0
+    },
+    {
+      "query_id": "q-032",
+      "category": "semantic",
+      "query": "change a table safely while old and new application versions run together",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-032-1",
+        "conv-032-2",
+        "conv-032-3",
+        "conv-032-4"
+      ],
+      "returned_ids": [
+        "conv-032-2",
+        "conv-032-4",
+        "conv-032-1",
+        "conv-032-3",
+        "conv-043-2"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 6.27740000000631,
+      "full_history_tokens": 12812,
+      "injected_tokens": 439,
+      "token_reduction": 0.965735248204808,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-032",
+      "category": "semantic",
+      "query": "change a table safely while old and new application versions run together",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-032-1",
+        "conv-032-2",
+        "conv-032-3",
+        "conv-032-4"
+      ],
+      "returned_ids": [
+        "conv-032-2",
+        "conv-032-4",
+        "conv-032-1",
+        "conv-032-3",
+        "conv-043-2"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 5.382599999997183,
+      "full_history_tokens": 12812,
+      "injected_tokens": 439,
+      "token_reduction": 0.965735248204808,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-033",
+      "category": "mixed",
+      "query": "backup restore drill recovery",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-033-1",
+        "conv-033-2",
+        "conv-033-3",
+        "conv-033-4"
+      ],
+      "returned_ids": [
+        "conv-033-2",
+        "conv-033-1",
+        "conv-033-4",
+        "conv-033-3",
+        "conv-006-2"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 4.743799999996554,
+      "full_history_tokens": 12803,
+      "injected_tokens": 382,
+      "token_reduction": 0.9701632429899243,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-033",
+      "category": "mixed",
+      "query": "backup restore drill recovery",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-033-1",
+        "conv-033-2",
+        "conv-033-3",
+        "conv-033-4"
+      ],
+      "returned_ids": [
+        "conv-033-2",
+        "conv-033-1",
+        "conv-033-3",
+        "conv-033-4",
+        "conv-006-2"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 4.497800000011921,
+      "full_history_tokens": 12803,
+      "injected_tokens": 382,
+      "token_reduction": 0.9701632429899243,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-033",
+      "category": "mixed",
+      "query": "backup restore drill recovery",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-033-1",
+        "conv-033-2",
+        "conv-033-3",
+        "conv-033-4"
+      ],
+      "returned_ids": [
+        "conv-033-2",
+        "conv-033-4",
+        "conv-033-1",
+        "conv-033-3"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 2.256999999997788,
+      "full_history_tokens": 12803,
+      "injected_tokens": 315,
+      "token_reduction": 0.9753963914707491,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-034",
+      "category": "keyword",
+      "query": "multipart upload retries",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-034-1",
+        "conv-034-2",
+        "conv-034-3",
+        "conv-034-4"
+      ],
+      "returned_ids": [
+        "conv-034-4",
+        "conv-034-1",
+        "conv-034-2",
+        "conv-034-3",
+        "conv-023-4"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 5.316800000000512,
+      "full_history_tokens": 12803,
+      "injected_tokens": 372,
+      "token_reduction": 0.9709443099273608,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-034",
+      "category": "keyword",
+      "query": "multipart upload retries",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-034-1",
+        "conv-034-2",
+        "conv-034-3",
+        "conv-034-4"
+      ],
+      "returned_ids": [
+        "conv-034-2",
+        "conv-034-1",
+        "conv-034-3",
+        "conv-034-4"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 2.355100000000675,
+      "full_history_tokens": 12803,
+      "injected_tokens": 303,
+      "token_reduction": 0.9763336717956729,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-034",
+      "category": "keyword",
+      "query": "multipart upload retries",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-034-1",
+        "conv-034-2",
+        "conv-034-3",
+        "conv-034-4"
+      ],
+      "returned_ids": [
+        "conv-034-2",
+        "conv-034-1",
+        "conv-034-4",
+        "conv-034-3",
+        "conv-023-4"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 4.510500000003958,
+      "full_history_tokens": 12803,
+      "injected_tokens": 372,
+      "token_reduction": 0.9709443099273608,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-035",
+      "category": "semantic",
+      "query": "keep related events in sequence when processing a stream",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-035-1",
+        "conv-035-2",
+        "conv-035-3",
+        "conv-035-4"
+      ],
+      "returned_ids": [],
+      "hit_at_1": 0,
+      "hit_at_5": 0,
+      "recall_at_5": 0,
+      "precision_at_5": 0,
+      "reciprocal_rank": 0,
+      "latency_ms": 1.9875999999931082,
+      "full_history_tokens": 12810,
+      "injected_tokens": 45,
+      "token_reduction": 0.9964871194379391,
+      "relevant_context_coverage": 0
+    },
+    {
+      "query_id": "q-035",
+      "category": "semantic",
+      "query": "keep related events in sequence when processing a stream",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-035-1",
+        "conv-035-2",
+        "conv-035-3",
+        "conv-035-4"
+      ],
+      "returned_ids": [
+        "conv-018-1",
+        "conv-018-2",
+        "conv-018-4",
+        "conv-018-3",
+        "conv-017-1"
+      ],
+      "hit_at_1": 0,
+      "hit_at_5": 0,
+      "recall_at_5": 0,
+      "precision_at_5": 0,
+      "reciprocal_rank": 0,
+      "latency_ms": 6.269799999994575,
+      "full_history_tokens": 12810,
+      "injected_tokens": 413,
+      "token_reduction": 0.9677595628415301,
+      "relevant_context_coverage": 0
+    },
+    {
+      "query_id": "q-035",
+      "category": "semantic",
+      "query": "keep related events in sequence when processing a stream",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-035-1",
+        "conv-035-2",
+        "conv-035-3",
+        "conv-035-4"
+      ],
+      "returned_ids": [
+        "conv-018-1",
+        "conv-018-2",
+        "conv-018-4",
+        "conv-018-3",
+        "conv-017-1"
+      ],
+      "hit_at_1": 0,
+      "hit_at_5": 0,
+      "recall_at_5": 0,
+      "precision_at_5": 0,
+      "reciprocal_rank": 0,
+      "latency_ms": 5.759100000010221,
+      "full_history_tokens": 12810,
+      "injected_tokens": 413,
+      "token_reduction": 0.9677595628415301,
+      "relevant_context_coverage": 0
+    },
+    {
+      "query_id": "q-036",
+      "category": "mixed",
+      "query": "keyword semantic rank fusion",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-036-1",
+        "conv-036-2",
+        "conv-036-3",
+        "conv-036-4"
+      ],
+      "returned_ids": [
+        "conv-036-1",
+        "conv-036-2",
+        "conv-036-3",
+        "conv-036-4",
+        "conv-014-3"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 5.490400000009686,
+      "full_history_tokens": 12803,
+      "injected_tokens": 386,
+      "token_reduction": 0.9698508162149496,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-036",
+      "category": "mixed",
+      "query": "keyword semantic rank fusion",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-036-1",
+        "conv-036-2",
+        "conv-036-3",
+        "conv-036-4"
+      ],
+      "returned_ids": [
+        "conv-036-1",
+        "conv-036-2",
+        "conv-036-3",
+        "conv-036-4",
+        "conv-014-3"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 5.167300000000978,
+      "full_history_tokens": 12803,
+      "injected_tokens": 386,
+      "token_reduction": 0.9698508162149496,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-036",
+      "category": "mixed",
+      "query": "keyword semantic rank fusion",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-036-1",
+        "conv-036-2",
+        "conv-036-3",
+        "conv-036-4"
+      ],
+      "returned_ids": [
+        "conv-036-2",
+        "conv-036-1",
+        "conv-036-3",
+        "conv-036-4"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 2.573499999998603,
+      "full_history_tokens": 12803,
+      "injected_tokens": 315,
+      "token_reduction": 0.9753963914707491,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-037",
+      "category": "keyword",
+      "query": "cosine similarity normalize vectors",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-037-1",
+        "conv-037-2",
+        "conv-037-3",
+        "conv-037-4"
+      ],
+      "returned_ids": [
+        "conv-037-2",
+        "conv-037-1",
+        "conv-037-4",
+        "conv-037-3"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 5.13310000000638,
+      "full_history_tokens": 12806,
+      "injected_tokens": 338,
+      "token_reduction": 0.9736061221302514,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-037",
+      "category": "keyword",
+      "query": "cosine similarity normalize vectors",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-037-1",
+        "conv-037-2",
+        "conv-037-3",
+        "conv-037-4"
+      ],
+      "returned_ids": [
+        "conv-037-2",
+        "conv-037-1",
+        "conv-037-3",
+        "conv-037-4"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 1.9047999999893364,
+      "full_history_tokens": 12806,
+      "injected_tokens": 338,
+      "token_reduction": 0.9736061221302514,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-037",
+      "category": "keyword",
+      "query": "cosine similarity normalize vectors",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-037-1",
+        "conv-037-2",
+        "conv-037-3",
+        "conv-037-4"
+      ],
+      "returned_ids": [
+        "conv-037-2",
+        "conv-037-1",
+        "conv-037-4",
+        "conv-037-3"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 5.328099999998813,
+      "full_history_tokens": 12806,
+      "injected_tokens": 338,
+      "token_reduction": 0.9736061221302514,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-038",
+      "category": "semantic",
+      "query": "retain information from text longer than the embedding model input limit",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-038-1",
+        "conv-038-2",
+        "conv-038-3",
+        "conv-038-4"
+      ],
+      "returned_ids": [],
+      "hit_at_1": 0,
+      "hit_at_5": 0,
+      "recall_at_5": 0,
+      "precision_at_5": 0,
+      "reciprocal_rank": 0,
+      "latency_ms": 2.1203999999997905,
+      "full_history_tokens": 12812,
+      "injected_tokens": 47,
+      "token_reduction": 0.9963315641586014,
+      "relevant_context_coverage": 0
+    },
+    {
+      "query_id": "q-038",
+      "category": "semantic",
+      "query": "retain information from text longer than the embedding model input limit",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-038-1",
+        "conv-038-2",
+        "conv-038-3",
+        "conv-038-4"
+      ],
+      "returned_ids": [
+        "conv-038-1",
+        "conv-038-2",
+        "conv-038-4",
+        "conv-038-3",
+        "conv-039-1"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 6.160600000002887,
+      "full_history_tokens": 12812,
+      "injected_tokens": 405,
+      "token_reduction": 0.9683890103028411,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-038",
+      "category": "semantic",
+      "query": "retain information from text longer than the embedding model input limit",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-038-1",
+        "conv-038-2",
+        "conv-038-3",
+        "conv-038-4"
+      ],
+      "returned_ids": [
+        "conv-038-1",
+        "conv-038-2",
+        "conv-038-4",
+        "conv-038-3",
+        "conv-039-1"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 6.521200000002864,
+      "full_history_tokens": 12812,
+      "injected_tokens": 405,
+      "token_reduction": 0.9683890103028411,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-039",
+      "category": "mixed",
+      "query": "RAG citations retrieved evidence",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-039-1",
+        "conv-039-2",
+        "conv-039-3",
+        "conv-039-4"
+      ],
+      "returned_ids": [
+        "conv-039-3",
+        "conv-039-2",
+        "conv-039-1",
+        "conv-039-4",
+        "conv-026-2"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 6.020700000008219,
+      "full_history_tokens": 12806,
+      "injected_tokens": 410,
+      "token_reduction": 0.9679837576136187,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-039",
+      "category": "mixed",
+      "query": "RAG citations retrieved evidence",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-039-1",
+        "conv-039-2",
+        "conv-039-3",
+        "conv-039-4"
+      ],
+      "returned_ids": [
+        "conv-039-3",
+        "conv-039-2",
+        "conv-039-1",
+        "conv-039-4",
+        "conv-026-2"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 5.2317000000039116,
+      "full_history_tokens": 12806,
+      "injected_tokens": 410,
+      "token_reduction": 0.9679837576136187,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-039",
+      "category": "mixed",
+      "query": "RAG citations retrieved evidence",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-039-1",
+        "conv-039-2",
+        "conv-039-3",
+        "conv-039-4"
+      ],
+      "returned_ids": [],
+      "hit_at_1": 0,
+      "hit_at_5": 0,
+      "recall_at_5": 0,
+      "precision_at_5": 0,
+      "reciprocal_rank": 0,
+      "latency_ms": 2.66820000000007,
+      "full_history_tokens": 12806,
+      "injected_tokens": 41,
+      "token_reduction": 0.9967983757613619,
+      "relevant_context_coverage": 0
+    },
+    {
+      "query_id": "q-040",
+      "category": "keyword",
+      "query": "prompt injection retrieved content",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-040-1",
+        "conv-040-2",
+        "conv-040-3",
+        "conv-040-4"
+      ],
+      "returned_ids": [
+        "conv-039-1",
+        "conv-039-2",
+        "conv-039-4",
+        "conv-039-3",
+        "conv-011-2"
+      ],
+      "hit_at_1": 0,
+      "hit_at_5": 0,
+      "recall_at_5": 0,
+      "precision_at_5": 0,
+      "reciprocal_rank": 0,
+      "latency_ms": 5.475200000000768,
+      "full_history_tokens": 12805,
+      "injected_tokens": 401,
+      "token_reduction": 0.9686841077704021,
+      "relevant_context_coverage": 0
+    },
+    {
+      "query_id": "q-040",
+      "category": "keyword",
+      "query": "prompt injection retrieved content",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-040-1",
+        "conv-040-2",
+        "conv-040-3",
+        "conv-040-4"
+      ],
+      "returned_ids": [],
+      "hit_at_1": 0,
+      "hit_at_5": 0,
+      "recall_at_5": 0,
+      "precision_at_5": 0,
+      "reciprocal_rank": 0,
+      "latency_ms": 2.292199999996228,
+      "full_history_tokens": 12805,
+      "injected_tokens": 40,
+      "token_reduction": 0.996876220226474,
+      "relevant_context_coverage": 0
+    },
+    {
+      "query_id": "q-040",
+      "category": "keyword",
+      "query": "prompt injection retrieved content",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-040-1",
+        "conv-040-2",
+        "conv-040-3",
+        "conv-040-4"
+      ],
+      "returned_ids": [
+        "conv-039-1",
+        "conv-039-2",
+        "conv-039-4",
+        "conv-039-3",
+        "conv-011-2"
+      ],
+      "hit_at_1": 0,
+      "hit_at_5": 0,
+      "recall_at_5": 0,
+      "precision_at_5": 0,
+      "reciprocal_rank": 0,
+      "latency_ms": 4.781199999997625,
+      "full_history_tokens": 12805,
+      "injected_tokens": 401,
+      "token_reduction": 0.9686841077704021,
+      "relevant_context_coverage": 0
+    },
+    {
+      "query_id": "q-041",
+      "category": "semantic",
+      "query": "make a timing dependent automated test reliable",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-041-1",
+        "conv-041-2",
+        "conv-041-3",
+        "conv-041-4"
+      ],
+      "returned_ids": [],
+      "hit_at_1": 0,
+      "hit_at_5": 0,
+      "recall_at_5": 0,
+      "precision_at_5": 0,
+      "reciprocal_rank": 0,
+      "latency_ms": 2.7707999999984168,
+      "full_history_tokens": 12807,
+      "injected_tokens": 42,
+      "token_reduction": 0.9967205434527993,
+      "relevant_context_coverage": 0
+    },
+    {
+      "query_id": "q-041",
+      "category": "semantic",
+      "query": "make a timing dependent automated test reliable",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-041-1",
+        "conv-041-2",
+        "conv-041-3",
+        "conv-041-4"
+      ],
+      "returned_ids": [
+        "conv-005-3",
+        "conv-031-2",
+        "conv-031-3",
+        "conv-050-3",
+        "conv-041-2"
+      ],
+      "hit_at_1": 0,
+      "hit_at_5": 1,
+      "recall_at_5": 0.25,
+      "precision_at_5": 0.2,
+      "reciprocal_rank": 0.2,
+      "latency_ms": 5.240699999994831,
+      "full_history_tokens": 12807,
+      "injected_tokens": 399,
+      "token_reduction": 0.9688451628015928,
+      "relevant_context_coverage": 0.25
+    },
+    {
+      "query_id": "q-041",
+      "category": "semantic",
+      "query": "make a timing dependent automated test reliable",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-041-1",
+        "conv-041-2",
+        "conv-041-3",
+        "conv-041-4"
+      ],
+      "returned_ids": [
+        "conv-005-3",
+        "conv-031-2",
+        "conv-031-3",
+        "conv-050-3",
+        "conv-041-2"
+      ],
+      "hit_at_1": 0,
+      "hit_at_5": 1,
+      "recall_at_5": 0.25,
+      "precision_at_5": 0.2,
+      "reciprocal_rank": 0.2,
+      "latency_ms": 5.237399999998161,
+      "full_history_tokens": 12807,
+      "injected_tokens": 399,
+      "token_reduction": 0.9688451628015928,
+      "relevant_context_coverage": 0.25
+    },
+    {
+      "query_id": "q-042",
+      "category": "mixed",
+      "query": "Git merge conflict markers",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-042-1",
+        "conv-042-2",
+        "conv-042-3",
+        "conv-042-4"
+      ],
+      "returned_ids": [
+        "conv-042-2",
+        "conv-042-3",
+        "conv-042-1",
+        "conv-042-4",
+        "conv-010-3"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 5.239499999996042,
+      "full_history_tokens": 12804,
+      "injected_tokens": 378,
+      "token_reduction": 0.9704779756326148,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-042",
+      "category": "mixed",
+      "query": "Git merge conflict markers",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-042-1",
+        "conv-042-2",
+        "conv-042-3",
+        "conv-042-4"
+      ],
+      "returned_ids": [
+        "conv-042-3",
+        "conv-042-2",
+        "conv-042-4",
+        "conv-042-1",
+        "conv-010-3"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 4.4539999999979045,
+      "full_history_tokens": 12804,
+      "injected_tokens": 378,
+      "token_reduction": 0.9704779756326148,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-042",
+      "category": "mixed",
+      "query": "Git merge conflict markers",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-042-1",
+        "conv-042-2",
+        "conv-042-3",
+        "conv-042-4"
+      ],
+      "returned_ids": [
+        "conv-042-2",
+        "conv-042-1",
+        "conv-042-3",
+        "conv-042-4"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 2.372899999987567,
+      "full_history_tokens": 12804,
+      "injected_tokens": 308,
+      "token_reduction": 0.9759450171821306,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-043",
+      "category": "keyword",
+      "query": "feature flag rollback rollout",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-043-1",
+        "conv-043-2",
+        "conv-043-3",
+        "conv-043-4"
+      ],
+      "returned_ids": [
+        "conv-043-2",
+        "conv-043-4",
+        "conv-043-1",
+        "conv-043-3",
+        "conv-033-3"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 4.890499999994063,
+      "full_history_tokens": 12804,
+      "injected_tokens": 393,
+      "token_reduction": 0.9693064667291471,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-043",
+      "category": "keyword",
+      "query": "feature flag rollback rollout",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-043-1",
+        "conv-043-2",
+        "conv-043-3",
+        "conv-043-4"
+      ],
+      "returned_ids": [
+        "conv-043-2",
+        "conv-043-1",
+        "conv-043-3",
+        "conv-043-4"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 3.247400000007474,
+      "full_history_tokens": 12804,
+      "injected_tokens": 324,
+      "token_reduction": 0.9746954076850984,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-043",
+      "category": "keyword",
+      "query": "feature flag rollback rollout",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-043-1",
+        "conv-043-2",
+        "conv-043-3",
+        "conv-043-4"
+      ],
+      "returned_ids": [
+        "conv-043-2",
+        "conv-043-1",
+        "conv-043-4",
+        "conv-043-3",
+        "conv-033-3"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 4.812100000010105,
+      "full_history_tokens": 12804,
+      "injected_tokens": 393,
+      "token_reduction": 0.9693064667291471,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-044",
+      "category": "semantic",
+      "query": "release with two environments so traffic can return to the previous one",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-044-1",
+        "conv-044-2",
+        "conv-044-3",
+        "conv-044-4"
+      ],
+      "returned_ids": [],
+      "hit_at_1": 0,
+      "hit_at_5": 0,
+      "recall_at_5": 0,
+      "precision_at_5": 0,
+      "reciprocal_rank": 0,
+      "latency_ms": 2.1498000000137836,
+      "full_history_tokens": 12811,
+      "injected_tokens": 46,
+      "token_reduction": 0.9964093357271095,
+      "relevant_context_coverage": 0
+    },
+    {
+      "query_id": "q-044",
+      "category": "semantic",
+      "query": "release with two environments so traffic can return to the previous one",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-044-1",
+        "conv-044-2",
+        "conv-044-3",
+        "conv-044-4"
+      ],
+      "returned_ids": [
+        "conv-044-3",
+        "conv-043-3",
+        "conv-006-3",
+        "conv-035-3",
+        "conv-044-2"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 0.5,
+      "precision_at_5": 0.4,
+      "reciprocal_rank": 1,
+      "latency_ms": 5.4689999999973224,
+      "full_history_tokens": 12811,
+      "injected_tokens": 383,
+      "token_reduction": 0.9701038170322379,
+      "relevant_context_coverage": 0.5
+    },
+    {
+      "query_id": "q-044",
+      "category": "semantic",
+      "query": "release with two environments so traffic can return to the previous one",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-044-1",
+        "conv-044-2",
+        "conv-044-3",
+        "conv-044-4"
+      ],
+      "returned_ids": [
+        "conv-044-3",
+        "conv-043-3",
+        "conv-006-3",
+        "conv-035-3",
+        "conv-044-2"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 0.5,
+      "precision_at_5": 0.4,
+      "reciprocal_rank": 1,
+      "latency_ms": 5.201100000005681,
+      "full_history_tokens": 12811,
+      "injected_tokens": 383,
+      "token_reduction": 0.9701038170322379,
+      "relevant_context_coverage": 0.5
+    },
+    {
+      "query_id": "q-045",
+      "category": "mixed",
+      "query": "Linux deleted file disk lsof",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-045-1",
+        "conv-045-2",
+        "conv-045-3",
+        "conv-045-4"
+      ],
+      "returned_ids": [
+        "conv-045-3",
+        "conv-045-2",
+        "conv-045-4",
+        "conv-045-1",
+        "conv-003-2"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 5.73070000000007,
+      "full_history_tokens": 12805,
+      "injected_tokens": 395,
+      "token_reduction": 0.9691526747364311,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-045",
+      "category": "mixed",
+      "query": "Linux deleted file disk lsof",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-045-1",
+        "conv-045-2",
+        "conv-045-3",
+        "conv-045-4"
+      ],
+      "returned_ids": [
+        "conv-045-3",
+        "conv-045-2",
+        "conv-045-4",
+        "conv-045-1",
+        "conv-003-2"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 4.905400000003283,
+      "full_history_tokens": 12805,
+      "injected_tokens": 395,
+      "token_reduction": 0.9691526747364311,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-045",
+      "category": "mixed",
+      "query": "Linux deleted file disk lsof",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-045-1",
+        "conv-045-2",
+        "conv-045-3",
+        "conv-045-4"
+      ],
+      "returned_ids": [],
+      "hit_at_1": 0,
+      "hit_at_5": 0,
+      "recall_at_5": 0,
+      "precision_at_5": 0,
+      "reciprocal_rank": 0,
+      "latency_ms": 2.214399999997113,
+      "full_history_tokens": 12805,
+      "injected_tokens": 40,
+      "token_reduction": 0.996876220226474,
+      "relevant_context_coverage": 0
+    },
+    {
+      "query_id": "q-046",
+      "category": "keyword",
+      "query": "Linux configuration file permissions",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-046-1",
+        "conv-046-2",
+        "conv-046-3",
+        "conv-046-4"
+      ],
+      "returned_ids": [
+        "conv-046-2",
+        "conv-046-1",
+        "conv-046-3",
+        "conv-046-4",
+        "conv-045-4"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 4.613100000002305,
+      "full_history_tokens": 12803,
+      "injected_tokens": 366,
+      "token_reduction": 0.9714129500898226,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-046",
+      "category": "keyword",
+      "query": "Linux configuration file permissions",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-046-1",
+        "conv-046-2",
+        "conv-046-3",
+        "conv-046-4"
+      ],
+      "returned_ids": [],
+      "hit_at_1": 0,
+      "hit_at_5": 0,
+      "recall_at_5": 0,
+      "precision_at_5": 0,
+      "reciprocal_rank": 0,
+      "latency_ms": 1.912800000005518,
+      "full_history_tokens": 12803,
+      "injected_tokens": 38,
+      "token_reduction": 0.9970319456377411,
+      "relevant_context_coverage": 0
+    },
+    {
+      "query_id": "q-046",
+      "category": "keyword",
+      "query": "Linux configuration file permissions",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-046-1",
+        "conv-046-2",
+        "conv-046-3",
+        "conv-046-4"
+      ],
+      "returned_ids": [
+        "conv-046-2",
+        "conv-046-1",
+        "conv-046-3",
+        "conv-046-4",
+        "conv-045-4"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 5.194399999993038,
+      "full_history_tokens": 12803,
+      "injected_tokens": 366,
+      "token_reduction": 0.9714129500898226,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-047",
+      "category": "semantic",
+      "query": "restore a realtime connection after a temporary network interruption",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-047-1",
+        "conv-047-2",
+        "conv-047-3",
+        "conv-047-4"
+      ],
+      "returned_ids": [],
+      "hit_at_1": 0,
+      "hit_at_5": 0,
+      "recall_at_5": 0,
+      "precision_at_5": 0,
+      "reciprocal_rank": 0,
+      "latency_ms": 2.6054999999905704,
+      "full_history_tokens": 12811,
+      "injected_tokens": 46,
+      "token_reduction": 0.9964093357271095,
+      "relevant_context_coverage": 0
+    },
+    {
+      "query_id": "q-047",
+      "category": "semantic",
+      "query": "restore a realtime connection after a temporary network interruption",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-047-1",
+        "conv-047-2",
+        "conv-047-3",
+        "conv-047-4"
+      ],
+      "returned_ids": [
+        "conv-047-2",
+        "conv-047-1",
+        "conv-047-3",
+        "conv-047-4",
+        "conv-022-2"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 5.685600000011618,
+      "full_history_tokens": 12811,
+      "injected_tokens": 379,
+      "token_reduction": 0.9704160487081415,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-047",
+      "category": "semantic",
+      "query": "restore a realtime connection after a temporary network interruption",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-047-1",
+        "conv-047-2",
+        "conv-047-3",
+        "conv-047-4"
+      ],
+      "returned_ids": [
+        "conv-047-2",
+        "conv-047-1",
+        "conv-047-3",
+        "conv-047-4",
+        "conv-022-2"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 5.6679000000003725,
+      "full_history_tokens": 12811,
+      "injected_tokens": 379,
+      "token_reduction": 0.9704160487081415,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-048",
+      "category": "mixed",
+      "query": "mobile battery polling push",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-048-1",
+        "conv-048-2",
+        "conv-048-3",
+        "conv-048-4"
+      ],
+      "returned_ids": [
+        "conv-048-2",
+        "conv-048-3",
+        "conv-048-1",
+        "conv-048-4",
+        "conv-029-3"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 5.086599999995087,
+      "full_history_tokens": 12803,
+      "injected_tokens": 375,
+      "token_reduction": 0.9707099898461298,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-048",
+      "category": "mixed",
+      "query": "mobile battery polling push",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-048-1",
+        "conv-048-2",
+        "conv-048-3",
+        "conv-048-4"
+      ],
+      "returned_ids": [
+        "conv-048-3",
+        "conv-048-2",
+        "conv-048-1",
+        "conv-048-4",
+        "conv-029-3"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 5.033699999999953,
+      "full_history_tokens": 12803,
+      "injected_tokens": 375,
+      "token_reduction": 0.9707099898461298,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-048",
+      "category": "mixed",
+      "query": "mobile battery polling push",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-048-1",
+        "conv-048-2",
+        "conv-048-3",
+        "conv-048-4"
+      ],
+      "returned_ids": [
+        "conv-048-2",
+        "conv-048-1",
+        "conv-048-3",
+        "conv-048-4"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 2.313299999994342,
+      "full_history_tokens": 12803,
+      "injected_tokens": 303,
+      "token_reduction": 0.9763336717956729,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-049",
+      "category": "keyword",
+      "query": "modal focus keyboard accessibility",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-049-1",
+        "conv-049-2",
+        "conv-049-3",
+        "conv-049-4"
+      ],
+      "returned_ids": [
+        "conv-049-2",
+        "conv-049-1",
+        "conv-049-3",
+        "conv-049-4",
+        "conv-014-1"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 5.665999999997439,
+      "full_history_tokens": 12804,
+      "injected_tokens": 379,
+      "token_reduction": 0.9703998750390503,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-049",
+      "category": "keyword",
+      "query": "modal focus keyboard accessibility",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-049-1",
+        "conv-049-2",
+        "conv-049-3",
+        "conv-049-4"
+      ],
+      "returned_ids": [],
+      "hit_at_1": 0,
+      "hit_at_5": 0,
+      "recall_at_5": 0,
+      "precision_at_5": 0,
+      "reciprocal_rank": 0,
+      "latency_ms": 2.328800000002957,
+      "full_history_tokens": 12804,
+      "injected_tokens": 39,
+      "token_reduction": 0.996954076850984,
+      "relevant_context_coverage": 0
+    },
+    {
+      "query_id": "q-049",
+      "category": "keyword",
+      "query": "modal focus keyboard accessibility",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-049-1",
+        "conv-049-2",
+        "conv-049-3",
+        "conv-049-4"
+      ],
+      "returned_ids": [
+        "conv-049-2",
+        "conv-049-1",
+        "conv-049-3",
+        "conv-049-4",
+        "conv-014-1"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 4.897500000006403,
+      "full_history_tokens": 12804,
+      "injected_tokens": 379,
+      "token_reduction": 0.9703998750390503,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-050",
+      "category": "semantic",
+      "query": "schedule recurring appointments correctly when clocks change seasonally",
+      "method": "bm25",
+      "relevant_ids": [
+        "conv-050-1",
+        "conv-050-2",
+        "conv-050-3",
+        "conv-050-4"
+      ],
+      "returned_ids": [],
+      "hit_at_1": 0,
+      "hit_at_5": 0,
+      "recall_at_5": 0,
+      "precision_at_5": 0,
+      "reciprocal_rank": 0,
+      "latency_ms": 2.021099999998114,
+      "full_history_tokens": 12812,
+      "injected_tokens": 47,
+      "token_reduction": 0.9963315641586014,
+      "relevant_context_coverage": 0
+    },
+    {
+      "query_id": "q-050",
+      "category": "semantic",
+      "query": "schedule recurring appointments correctly when clocks change seasonally",
+      "method": "hybrid",
+      "relevant_ids": [
+        "conv-050-1",
+        "conv-050-2",
+        "conv-050-3",
+        "conv-050-4"
+      ],
+      "returned_ids": [
+        "conv-050-3",
+        "conv-050-1",
+        "conv-050-2",
+        "conv-050-4",
+        "conv-024-2"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 6.038399999990361,
+      "full_history_tokens": 12812,
+      "injected_tokens": 410,
+      "token_reduction": 0.9679987511707774,
+      "relevant_context_coverage": 1
+    },
+    {
+      "query_id": "q-050",
+      "category": "semantic",
+      "query": "schedule recurring appointments correctly when clocks change seasonally",
+      "method": "semantic",
+      "relevant_ids": [
+        "conv-050-1",
+        "conv-050-2",
+        "conv-050-3",
+        "conv-050-4"
+      ],
+      "returned_ids": [
+        "conv-050-3",
+        "conv-050-1",
+        "conv-050-2",
+        "conv-050-4",
+        "conv-024-2"
+      ],
+      "hit_at_1": 1,
+      "hit_at_5": 1,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "reciprocal_rank": 1,
+      "latency_ms": 6.284800000008545,
+      "full_history_tokens": 12812,
+      "injected_tokens": 410,
+      "token_reduction": 0.9679987511707774,
+      "relevant_context_coverage": 1
+    }
+  ]
+}

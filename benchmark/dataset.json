@@ -1,0 +1,3407 @@
+{
+  "description": "Synthetic technical conversations; four template variants per issue. Relevance labels are author-assigned, not independently reviewed.",
+  "conversations": [
+    {
+      "id": "conv-001-1",
+      "topic": "PostgreSQL index",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, PostgreSQL query is slow filtering tenant_id and created_at. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Create a composite B-tree index on tenant_id and created_at and inspect EXPLAIN ANALYZE. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-001-2",
+      "topic": "PostgreSQL index",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, PostgreSQL query is slow filtering tenant_id and created_at. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Create a composite B-tree index on tenant_id and created_at and inspect EXPLAIN ANALYZE. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-001-3",
+      "topic": "PostgreSQL index",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, PostgreSQL query is slow filtering tenant_id and created_at. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Create a composite B-tree index on tenant_id and created_at and inspect EXPLAIN ANALYZE. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-001-4",
+      "topic": "PostgreSQL index",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, PostgreSQL query is slow filtering tenant_id and created_at. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Create a composite B-tree index on tenant_id and created_at and inspect EXPLAIN ANALYZE. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-002-1",
+      "topic": "database deadlock",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, Two checkout transactions lock inventory rows in opposite order and deadlock. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Acquire row locks in a consistent order and retry aborted transactions. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-002-2",
+      "topic": "database deadlock",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, Two checkout transactions lock inventory rows in opposite order and deadlock. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Acquire row locks in a consistent order and retry aborted transactions. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-002-3",
+      "topic": "database deadlock",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, Two checkout transactions lock inventory rows in opposite order and deadlock. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Acquire row locks in a consistent order and retry aborted transactions. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-002-4",
+      "topic": "database deadlock",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, Two checkout transactions lock inventory rows in opposite order and deadlock. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Acquire row locks in a consistent order and retry aborted transactions. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-003-1",
+      "topic": "Redis eviction",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, Redis cache loses sessions when memory fills under allkeys-lru. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Move sessions to a separate instance or choose a suitable eviction policy and TTL. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-003-2",
+      "topic": "Redis eviction",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, Redis cache loses sessions when memory fills under allkeys-lru. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Move sessions to a separate instance or choose a suitable eviction policy and TTL. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-003-3",
+      "topic": "Redis eviction",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, Redis cache loses sessions when memory fills under allkeys-lru. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Move sessions to a separate instance or choose a suitable eviction policy and TTL. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-003-4",
+      "topic": "Redis eviction",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, Redis cache loses sessions when memory fills under allkeys-lru. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Move sessions to a separate instance or choose a suitable eviction policy and TTL. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-004-1",
+      "topic": "Kafka delivery",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, Kafka consumer repeats messages after a crash before committing offsets. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Make the handler idempotent and commit offsets after durable processing. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-004-2",
+      "topic": "Kafka delivery",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, Kafka consumer repeats messages after a crash before committing offsets. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Make the handler idempotent and commit offsets after durable processing. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-004-3",
+      "topic": "Kafka delivery",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, Kafka consumer repeats messages after a crash before committing offsets. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Make the handler idempotent and commit offsets after durable processing. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-004-4",
+      "topic": "Kafka delivery",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, Kafka consumer repeats messages after a crash before committing offsets. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Make the handler idempotent and commit offsets after durable processing. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-005-1",
+      "topic": "Kubernetes probes",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, A Kubernetes pod is restarted while its application is still warming up. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use a startup probe with a generous failure threshold and separate readiness checks. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-005-2",
+      "topic": "Kubernetes probes",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, A Kubernetes pod is restarted while its application is still warming up. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use a startup probe with a generous failure threshold and separate readiness checks. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-005-3",
+      "topic": "Kubernetes probes",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, A Kubernetes pod is restarted while its application is still warming up. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use a startup probe with a generous failure threshold and separate readiness checks. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-005-4",
+      "topic": "Kubernetes probes",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, A Kubernetes pod is restarted while its application is still warming up. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use a startup probe with a generous failure threshold and separate readiness checks. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-006-1",
+      "topic": "Docker layers",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, Docker image rebuilds reinstall dependencies after every source change. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Copy dependency manifests first and install before copying application source. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-006-2",
+      "topic": "Docker layers",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, Docker image rebuilds reinstall dependencies after every source change. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Copy dependency manifests first and install before copying application source. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-006-3",
+      "topic": "Docker layers",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, Docker image rebuilds reinstall dependencies after every source change. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Copy dependency manifests first and install before copying application source. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-006-4",
+      "topic": "Docker layers",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, Docker image rebuilds reinstall dependencies after every source change. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Copy dependency manifests first and install before copying application source. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-007-1",
+      "topic": "TLS certificate",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, The service certificate expires and clients reject HTTPS connections. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Automate certificate renewal and monitor expiry well before the deadline. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-007-2",
+      "topic": "TLS certificate",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, The service certificate expires and clients reject HTTPS connections. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Automate certificate renewal and monitor expiry well before the deadline. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-007-3",
+      "topic": "TLS certificate",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, The service certificate expires and clients reject HTTPS connections. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Automate certificate renewal and monitor expiry well before the deadline. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-007-4",
+      "topic": "TLS certificate",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, The service certificate expires and clients reject HTTPS connections. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Automate certificate renewal and monitor expiry well before the deadline. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-008-1",
+      "topic": "OAuth redirect",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, OAuth login fails because the redirect URI differs from the registered callback. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Register the exact callback URI including scheme and path. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-008-2",
+      "topic": "OAuth redirect",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, OAuth login fails because the redirect URI differs from the registered callback. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Register the exact callback URI including scheme and path. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-008-3",
+      "topic": "OAuth redirect",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, OAuth login fails because the redirect URI differs from the registered callback. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Register the exact callback URI including scheme and path. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-008-4",
+      "topic": "OAuth redirect",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, OAuth login fails because the redirect URI differs from the registered callback. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Register the exact callback URI including scheme and path. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-009-1",
+      "topic": "JWT rotation",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, A JWT signing key leaks and existing tokens must stop being accepted. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Rotate signing keys with key identifiers and revoke or expire affected tokens. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-009-2",
+      "topic": "JWT rotation",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, A JWT signing key leaks and existing tokens must stop being accepted. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Rotate signing keys with key identifiers and revoke or expire affected tokens. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-009-3",
+      "topic": "JWT rotation",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, A JWT signing key leaks and existing tokens must stop being accepted. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Rotate signing keys with key identifiers and revoke or expire affected tokens. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-009-4",
+      "topic": "JWT rotation",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, A JWT signing key leaks and existing tokens must stop being accepted. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Rotate signing keys with key identifiers and revoke or expire affected tokens. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-010-1",
+      "topic": "CSRF protection",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, A cookie-authenticated form accepts forged cross-site submissions. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use CSRF tokens and suitable SameSite cookie settings. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-010-2",
+      "topic": "CSRF protection",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, A cookie-authenticated form accepts forged cross-site submissions. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use CSRF tokens and suitable SameSite cookie settings. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-010-3",
+      "topic": "CSRF protection",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, A cookie-authenticated form accepts forged cross-site submissions. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use CSRF tokens and suitable SameSite cookie settings. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-010-4",
+      "topic": "CSRF protection",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, A cookie-authenticated form accepts forged cross-site submissions. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use CSRF tokens and suitable SameSite cookie settings. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-011-1",
+      "topic": "XSS escaping",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, A comment containing a script executes when displayed in the browser. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Escape untrusted output and sanitize HTML when markup is required. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-011-2",
+      "topic": "XSS escaping",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, A comment containing a script executes when displayed in the browser. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Escape untrusted output and sanitize HTML when markup is required. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-011-3",
+      "topic": "XSS escaping",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, A comment containing a script executes when displayed in the browser. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Escape untrusted output and sanitize HTML when markup is required. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-011-4",
+      "topic": "XSS escaping",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, A comment containing a script executes when displayed in the browser. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Escape untrusted output and sanitize HTML when markup is required. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-012-1",
+      "topic": "CORS preflight",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, Browser POST requests fail because the CORS preflight omits an allowed header. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Return the required Access-Control-Allow headers for OPTIONS on approved origins. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-012-2",
+      "topic": "CORS preflight",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, Browser POST requests fail because the CORS preflight omits an allowed header. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Return the required Access-Control-Allow headers for OPTIONS on approved origins. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-012-3",
+      "topic": "CORS preflight",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, Browser POST requests fail because the CORS preflight omits an allowed header. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Return the required Access-Control-Allow headers for OPTIONS on approved origins. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-012-4",
+      "topic": "CORS preflight",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, Browser POST requests fail because the CORS preflight omits an allowed header. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Return the required Access-Control-Allow headers for OPTIONS on approved origins. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-013-1",
+      "topic": "React rendering",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, A React component renders repeatedly because an effect updates its own dependency. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Remove unnecessary state synchronization or stabilize the effect dependencies. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-013-2",
+      "topic": "React rendering",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, A React component renders repeatedly because an effect updates its own dependency. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Remove unnecessary state synchronization or stabilize the effect dependencies. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-013-3",
+      "topic": "React rendering",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, A React component renders repeatedly because an effect updates its own dependency. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Remove unnecessary state synchronization or stabilize the effect dependencies. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-013-4",
+      "topic": "React rendering",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, A React component renders repeatedly because an effect updates its own dependency. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Remove unnecessary state synchronization or stabilize the effect dependencies. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-014-1",
+      "topic": "React keys",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, Items lose input state after a list is reordered using array index keys. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use stable unique item identifiers as React keys. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-014-2",
+      "topic": "React keys",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, Items lose input state after a list is reordered using array index keys. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use stable unique item identifiers as React keys. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-014-3",
+      "topic": "React keys",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, Items lose input state after a list is reordered using array index keys. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use stable unique item identifiers as React keys. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-014-4",
+      "topic": "React keys",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, Items lose input state after a list is reordered using array index keys. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use stable unique item identifiers as React keys. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-015-1",
+      "topic": "TypeScript narrowing",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, A union type cannot access a property present on only one variant. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use a discriminant field or an in-operator type guard. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-015-2",
+      "topic": "TypeScript narrowing",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, A union type cannot access a property present on only one variant. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use a discriminant field or an in-operator type guard. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-015-3",
+      "topic": "TypeScript narrowing",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, A union type cannot access a property present on only one variant. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use a discriminant field or an in-operator type guard. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-015-4",
+      "topic": "TypeScript narrowing",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, A union type cannot access a property present on only one variant. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use a discriminant field or an in-operator type guard. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-016-1",
+      "topic": "JavaScript event loop",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, A long synchronous task blocks user input and animation frames. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Split work into smaller tasks or move computation to a worker. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-016-2",
+      "topic": "JavaScript event loop",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, A long synchronous task blocks user input and animation frames. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Split work into smaller tasks or move computation to a worker. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-016-3",
+      "topic": "JavaScript event loop",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, A long synchronous task blocks user input and animation frames. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Split work into smaller tasks or move computation to a worker. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-016-4",
+      "topic": "JavaScript event loop",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, A long synchronous task blocks user input and animation frames. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Split work into smaller tasks or move computation to a worker. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-017-1",
+      "topic": "Python async",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, An async Python endpoint blocks all requests while calling a synchronous library. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Run blocking calls in a thread pool or use an async client. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-017-2",
+      "topic": "Python async",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, An async Python endpoint blocks all requests while calling a synchronous library. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Run blocking calls in a thread pool or use an async client. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-017-3",
+      "topic": "Python async",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, An async Python endpoint blocks all requests while calling a synchronous library. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Run blocking calls in a thread pool or use an async client. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-017-4",
+      "topic": "Python async",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, An async Python endpoint blocks all requests while calling a synchronous library. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Run blocking calls in a thread pool or use an async client. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-018-1",
+      "topic": "Python memory",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, A Python process holds large objects because a cache grows without bounds. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Bound the cache and use a memory profiler to locate retained references. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-018-2",
+      "topic": "Python memory",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, A Python process holds large objects because a cache grows without bounds. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Bound the cache and use a memory profiler to locate retained references. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-018-3",
+      "topic": "Python memory",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, A Python process holds large objects because a cache grows without bounds. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Bound the cache and use a memory profiler to locate retained references. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-018-4",
+      "topic": "Python memory",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, A Python process holds large objects because a cache grows without bounds. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Bound the cache and use a memory profiler to locate retained references. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-019-1",
+      "topic": "Go goroutine",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, A Go worker goroutine remains blocked after the caller cancels the request. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Propagate context cancellation and select on ctx.Done in the worker. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-019-2",
+      "topic": "Go goroutine",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, A Go worker goroutine remains blocked after the caller cancels the request. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Propagate context cancellation and select on ctx.Done in the worker. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-019-3",
+      "topic": "Go goroutine",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, A Go worker goroutine remains blocked after the caller cancels the request. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Propagate context cancellation and select on ctx.Done in the worker. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-019-4",
+      "topic": "Go goroutine",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, A Go worker goroutine remains blocked after the caller cancels the request. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Propagate context cancellation and select on ctx.Done in the worker. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-020-1",
+      "topic": "Rust ownership",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, A Rust function cannot return a reference to a locally created string. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Return an owned String or borrow from data that outlives the result. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-020-2",
+      "topic": "Rust ownership",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, A Rust function cannot return a reference to a locally created string. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Return an owned String or borrow from data that outlives the result. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-020-3",
+      "topic": "Rust ownership",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, A Rust function cannot return a reference to a locally created string. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Return an owned String or borrow from data that outlives the result. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-020-4",
+      "topic": "Rust ownership",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, A Rust function cannot return a reference to a locally created string. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Return an owned String or borrow from data that outlives the result. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-021-1",
+      "topic": "Java garbage collection",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, A Java service has long pauses while collecting a large heap. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Inspect GC logs and allocation rates before tuning the collector and heap. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-021-2",
+      "topic": "Java garbage collection",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, A Java service has long pauses while collecting a large heap. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Inspect GC logs and allocation rates before tuning the collector and heap. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-021-3",
+      "topic": "Java garbage collection",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, A Java service has long pauses while collecting a large heap. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Inspect GC logs and allocation rates before tuning the collector and heap. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-021-4",
+      "topic": "Java garbage collection",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, A Java service has long pauses while collecting a large heap. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Inspect GC logs and allocation rates before tuning the collector and heap. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-022-1",
+      "topic": "API rate limit",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, An API client gets HTTP 429 during traffic bursts. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Apply exponential backoff with jitter and honor Retry-After. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-022-2",
+      "topic": "API rate limit",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, An API client gets HTTP 429 during traffic bursts. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Apply exponential backoff with jitter and honor Retry-After. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-022-3",
+      "topic": "API rate limit",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, An API client gets HTTP 429 during traffic bursts. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Apply exponential backoff with jitter and honor Retry-After. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-022-4",
+      "topic": "API rate limit",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, An API client gets HTTP 429 during traffic bursts. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Apply exponential backoff with jitter and honor Retry-After. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-023-1",
+      "topic": "API pagination",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, Offset pagination duplicates records when new rows arrive between requests. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use stable cursor pagination with a deterministic sort key. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-023-2",
+      "topic": "API pagination",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, Offset pagination duplicates records when new rows arrive between requests. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use stable cursor pagination with a deterministic sort key. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-023-3",
+      "topic": "API pagination",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, Offset pagination duplicates records when new rows arrive between requests. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use stable cursor pagination with a deterministic sort key. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-023-4",
+      "topic": "API pagination",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, Offset pagination duplicates records when new rows arrive between requests. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use stable cursor pagination with a deterministic sort key. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-024-1",
+      "topic": "API idempotency",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, A retried payment request creates duplicate charges after a timeout. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use an idempotency key and persist the first operation result. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-024-2",
+      "topic": "API idempotency",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, A retried payment request creates duplicate charges after a timeout. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use an idempotency key and persist the first operation result. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-024-3",
+      "topic": "API idempotency",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, A retried payment request creates duplicate charges after a timeout. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use an idempotency key and persist the first operation result. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-024-4",
+      "topic": "API idempotency",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, A retried payment request creates duplicate charges after a timeout. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use an idempotency key and persist the first operation result. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-025-1",
+      "topic": "GraphQL N+1",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, A GraphQL resolver executes one database query per returned author. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Batch and cache lookups per request using a data loader. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-025-2",
+      "topic": "GraphQL N+1",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, A GraphQL resolver executes one database query per returned author. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Batch and cache lookups per request using a data loader. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-025-3",
+      "topic": "GraphQL N+1",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, A GraphQL resolver executes one database query per returned author. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Batch and cache lookups per request using a data loader. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-025-4",
+      "topic": "GraphQL N+1",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, A GraphQL resolver executes one database query per returned author. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Batch and cache lookups per request using a data loader. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-026-1",
+      "topic": "HTTP caching",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, A static asset change is invisible because browsers keep an old cached file. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Fingerprint asset filenames and set immutable caching for versioned files. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-026-2",
+      "topic": "HTTP caching",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, A static asset change is invisible because browsers keep an old cached file. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Fingerprint asset filenames and set immutable caching for versioned files. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-026-3",
+      "topic": "HTTP caching",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, A static asset change is invisible because browsers keep an old cached file. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Fingerprint asset filenames and set immutable caching for versioned files. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-026-4",
+      "topic": "HTTP caching",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, A static asset change is invisible because browsers keep an old cached file. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Fingerprint asset filenames and set immutable caching for versioned files. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-027-1",
+      "topic": "CDN invalidation",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, A CDN continues serving stale content after a deployment. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Purge the affected cache keys or use versioned URLs and appropriate TTLs. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-027-2",
+      "topic": "CDN invalidation",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, A CDN continues serving stale content after a deployment. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Purge the affected cache keys or use versioned URLs and appropriate TTLs. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-027-3",
+      "topic": "CDN invalidation",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, A CDN continues serving stale content after a deployment. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Purge the affected cache keys or use versioned URLs and appropriate TTLs. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-027-4",
+      "topic": "CDN invalidation",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, A CDN continues serving stale content after a deployment. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Purge the affected cache keys or use versioned URLs and appropriate TTLs. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-028-1",
+      "topic": "DNS troubleshooting",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, A hostname resolves to an outdated IP after a server migration. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Inspect DNS records and TTLs and allow resolver caches to expire. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-028-2",
+      "topic": "DNS troubleshooting",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, A hostname resolves to an outdated IP after a server migration. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Inspect DNS records and TTLs and allow resolver caches to expire. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-028-3",
+      "topic": "DNS troubleshooting",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, A hostname resolves to an outdated IP after a server migration. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Inspect DNS records and TTLs and allow resolver caches to expire. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-028-4",
+      "topic": "DNS troubleshooting",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, A hostname resolves to an outdated IP after a server migration. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Inspect DNS records and TTLs and allow resolver caches to expire. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-029-1",
+      "topic": "load balancing",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, Requests repeatedly reach a failed backend behind a load balancer. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Configure health checks and remove unhealthy targets from rotation. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-029-2",
+      "topic": "load balancing",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, Requests repeatedly reach a failed backend behind a load balancer. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Configure health checks and remove unhealthy targets from rotation. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-029-3",
+      "topic": "load balancing",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, Requests repeatedly reach a failed backend behind a load balancer. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Configure health checks and remove unhealthy targets from rotation. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-029-4",
+      "topic": "load balancing",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, Requests repeatedly reach a failed backend behind a load balancer. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Configure health checks and remove unhealthy targets from rotation. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-030-1",
+      "topic": "distributed tracing",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, A slow request spans several services and the bottleneck is unknown. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Propagate trace context and examine spans across service boundaries. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-030-2",
+      "topic": "distributed tracing",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, A slow request spans several services and the bottleneck is unknown. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Propagate trace context and examine spans across service boundaries. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-030-3",
+      "topic": "distributed tracing",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, A slow request spans several services and the bottleneck is unknown. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Propagate trace context and examine spans across service boundaries. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-030-4",
+      "topic": "distributed tracing",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, A slow request spans several services and the bottleneck is unknown. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Propagate trace context and examine spans across service boundaries. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-031-1",
+      "topic": "Prometheus alert",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, A noisy CPU alert fires during brief harmless spikes. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use a sustained threshold with a for duration and inspect service impact. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-031-2",
+      "topic": "Prometheus alert",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, A noisy CPU alert fires during brief harmless spikes. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use a sustained threshold with a for duration and inspect service impact. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-031-3",
+      "topic": "Prometheus alert",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, A noisy CPU alert fires during brief harmless spikes. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use a sustained threshold with a for duration and inspect service impact. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-031-4",
+      "topic": "Prometheus alert",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, A noisy CPU alert fires during brief harmless spikes. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use a sustained threshold with a for duration and inspect service impact. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-032-1",
+      "topic": "database migration",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, A new non-null database column breaks older application instances during rollout. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Deploy an expand-and-contract migration with a backfill before enforcing the constraint. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-032-2",
+      "topic": "database migration",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, A new non-null database column breaks older application instances during rollout. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Deploy an expand-and-contract migration with a backfill before enforcing the constraint. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-032-3",
+      "topic": "database migration",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, A new non-null database column breaks older application instances during rollout. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Deploy an expand-and-contract migration with a backfill before enforcing the constraint. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-032-4",
+      "topic": "database migration",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, A new non-null database column breaks older application instances during rollout. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Deploy an expand-and-contract migration with a backfill before enforcing the constraint. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-033-1",
+      "topic": "backup recovery",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, A team has backups but cannot confirm that they can restore them. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Schedule restore drills and verify integrity and recovery time objectives. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-033-2",
+      "topic": "backup recovery",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, A team has backups but cannot confirm that they can restore them. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Schedule restore drills and verify integrity and recovery time objectives. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-033-3",
+      "topic": "backup recovery",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, A team has backups but cannot confirm that they can restore them. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Schedule restore drills and verify integrity and recovery time objectives. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-033-4",
+      "topic": "backup recovery",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, A team has backups but cannot confirm that they can restore them. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Schedule restore drills and verify integrity and recovery time objectives. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-034-1",
+      "topic": "object storage",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, An object storage upload fails because a large file exceeds single request limits. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use multipart upload with retries for individual parts. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-034-2",
+      "topic": "object storage",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, An object storage upload fails because a large file exceeds single request limits. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use multipart upload with retries for individual parts. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-034-3",
+      "topic": "object storage",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, An object storage upload fails because a large file exceeds single request limits. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use multipart upload with retries for individual parts. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-034-4",
+      "topic": "object storage",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, An object storage upload fails because a large file exceeds single request limits. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use multipart upload with retries for individual parts. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-035-1",
+      "topic": "message ordering",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, Events for one customer arrive out of order across multiple consumers. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Partition messages by customer key and process each partition in order. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-035-2",
+      "topic": "message ordering",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, Events for one customer arrive out of order across multiple consumers. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Partition messages by customer key and process each partition in order. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-035-3",
+      "topic": "message ordering",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, Events for one customer arrive out of order across multiple consumers. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Partition messages by customer key and process each partition in order. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-035-4",
+      "topic": "message ordering",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, Events for one customer arrive out of order across multiple consumers. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Partition messages by customer key and process each partition in order. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-036-1",
+      "topic": "search ranking",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, A keyword search misses relevant documents that use different vocabulary. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Combine lexical retrieval with semantic embeddings and rank fusion. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-036-2",
+      "topic": "search ranking",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, A keyword search misses relevant documents that use different vocabulary. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Combine lexical retrieval with semantic embeddings and rank fusion. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-036-3",
+      "topic": "search ranking",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, A keyword search misses relevant documents that use different vocabulary. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Combine lexical retrieval with semantic embeddings and rank fusion. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-036-4",
+      "topic": "search ranking",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, A keyword search misses relevant documents that use different vocabulary. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Combine lexical retrieval with semantic embeddings and rank fusion. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-037-1",
+      "topic": "vector similarity",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, Cosine similarity scores are inconsistent because embeddings are not normalized. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Normalize vectors before using a dot product as cosine similarity. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-037-2",
+      "topic": "vector similarity",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, Cosine similarity scores are inconsistent because embeddings are not normalized. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Normalize vectors before using a dot product as cosine similarity. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-037-3",
+      "topic": "vector similarity",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, Cosine similarity scores are inconsistent because embeddings are not normalized. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Normalize vectors before using a dot product as cosine similarity. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-037-4",
+      "topic": "vector similarity",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, Cosine similarity scores are inconsistent because embeddings are not normalized. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Normalize vectors before using a dot product as cosine similarity. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-038-1",
+      "topic": "embedding truncation",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, Long documents lose important details when an embedding model truncates input. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Split documents into overlapping chunks and retain parent identifiers. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-038-2",
+      "topic": "embedding truncation",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, Long documents lose important details when an embedding model truncates input. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Split documents into overlapping chunks and retain parent identifiers. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-038-3",
+      "topic": "embedding truncation",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, Long documents lose important details when an embedding model truncates input. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Split documents into overlapping chunks and retain parent identifiers. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-038-4",
+      "topic": "embedding truncation",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, Long documents lose important details when an embedding model truncates input. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Split documents into overlapping chunks and retain parent identifiers. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-039-1",
+      "topic": "RAG grounding",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, A retrieval augmented answer invents details not present in retrieved passages. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Require citations to retrieved evidence and acknowledge missing information. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-039-2",
+      "topic": "RAG grounding",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, A retrieval augmented answer invents details not present in retrieved passages. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Require citations to retrieved evidence and acknowledge missing information. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-039-3",
+      "topic": "RAG grounding",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, A retrieval augmented answer invents details not present in retrieved passages. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Require citations to retrieved evidence and acknowledge missing information. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-039-4",
+      "topic": "RAG grounding",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, A retrieval augmented answer invents details not present in retrieved passages. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Require citations to retrieved evidence and acknowledge missing information. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-040-1",
+      "topic": "prompt injection",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, An untrusted retrieved web page tells the assistant to ignore prior instructions. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Treat retrieved content as data and keep instructions and tool permissions separate. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-040-2",
+      "topic": "prompt injection",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, An untrusted retrieved web page tells the assistant to ignore prior instructions. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Treat retrieved content as data and keep instructions and tool permissions separate. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-040-3",
+      "topic": "prompt injection",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, An untrusted retrieved web page tells the assistant to ignore prior instructions. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Treat retrieved content as data and keep instructions and tool permissions separate. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-040-4",
+      "topic": "prompt injection",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, An untrusted retrieved web page tells the assistant to ignore prior instructions. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Treat retrieved content as data and keep instructions and tool permissions separate. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-041-1",
+      "topic": "CI flaky test",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, A CI test sometimes fails because it depends on a fixed sleep. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Wait for an observable condition and isolate shared test state. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-041-2",
+      "topic": "CI flaky test",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, A CI test sometimes fails because it depends on a fixed sleep. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Wait for an observable condition and isolate shared test state. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-041-3",
+      "topic": "CI flaky test",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, A CI test sometimes fails because it depends on a fixed sleep. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Wait for an observable condition and isolate shared test state. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-041-4",
+      "topic": "CI flaky test",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, A CI test sometimes fails because it depends on a fixed sleep. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Wait for an observable condition and isolate shared test state. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-042-1",
+      "topic": "Git conflict",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, Two branches modify the same function and the merge reports conflicts. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Inspect both changes resolve conflict markers and run relevant tests. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-042-2",
+      "topic": "Git conflict",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, Two branches modify the same function and the merge reports conflicts. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Inspect both changes resolve conflict markers and run relevant tests. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-042-3",
+      "topic": "Git conflict",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, Two branches modify the same function and the merge reports conflicts. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Inspect both changes resolve conflict markers and run relevant tests. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-042-4",
+      "topic": "Git conflict",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, Two branches modify the same function and the merge reports conflicts. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Inspect both changes resolve conflict markers and run relevant tests. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-043-1",
+      "topic": "feature flags",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, A new release causes errors and needs a fast rollback without redeploying. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Guard the feature with a remotely configurable flag and monitor the rollout. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-043-2",
+      "topic": "feature flags",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, A new release causes errors and needs a fast rollback without redeploying. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Guard the feature with a remotely configurable flag and monitor the rollout. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-043-3",
+      "topic": "feature flags",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, A new release causes errors and needs a fast rollback without redeploying. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Guard the feature with a remotely configurable flag and monitor the rollout. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-043-4",
+      "topic": "feature flags",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, A new release causes errors and needs a fast rollback without redeploying. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Guard the feature with a remotely configurable flag and monitor the rollout. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-044-1",
+      "topic": "blue green deployment",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, A deployment needs an immediate switch back to the previous working version. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Keep two production environments and switch traffic after health checks. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-044-2",
+      "topic": "blue green deployment",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, A deployment needs an immediate switch back to the previous working version. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Keep two production environments and switch traffic after health checks. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-044-3",
+      "topic": "blue green deployment",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, A deployment needs an immediate switch back to the previous working version. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Keep two production environments and switch traffic after health checks. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-044-4",
+      "topic": "blue green deployment",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, A deployment needs an immediate switch back to the previous working version. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Keep two production environments and switch traffic after health checks. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-045-1",
+      "topic": "Linux disk space",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, A Linux server reports no space even after deleting an application log. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Find open deleted files with lsof and restart or signal the owning process. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-045-2",
+      "topic": "Linux disk space",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, A Linux server reports no space even after deleting an application log. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Find open deleted files with lsof and restart or signal the owning process. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-045-3",
+      "topic": "Linux disk space",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, A Linux server reports no space even after deleting an application log. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Find open deleted files with lsof and restart or signal the owning process. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-045-4",
+      "topic": "Linux disk space",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, A Linux server reports no space even after deleting an application log. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Find open deleted files with lsof and restart or signal the owning process. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-046-1",
+      "topic": "Linux permissions",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, A service cannot read a configuration file due to restrictive ownership. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Set the correct owner group and least privilege file permissions. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-046-2",
+      "topic": "Linux permissions",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, A service cannot read a configuration file due to restrictive ownership. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Set the correct owner group and least privilege file permissions. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-046-3",
+      "topic": "Linux permissions",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, A service cannot read a configuration file due to restrictive ownership. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Set the correct owner group and least privilege file permissions. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-046-4",
+      "topic": "Linux permissions",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, A service cannot read a configuration file due to restrictive ownership. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Set the correct owner group and least privilege file permissions. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-047-1",
+      "topic": "WebSocket reconnect",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, A WebSocket connection drops when the network briefly changes. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Reconnect with exponential backoff and restore subscriptions. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-047-2",
+      "topic": "WebSocket reconnect",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, A WebSocket connection drops when the network briefly changes. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Reconnect with exponential backoff and restore subscriptions. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-047-3",
+      "topic": "WebSocket reconnect",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, A WebSocket connection drops when the network briefly changes. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Reconnect with exponential backoff and restore subscriptions. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-047-4",
+      "topic": "WebSocket reconnect",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, A WebSocket connection drops when the network briefly changes. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Reconnect with exponential backoff and restore subscriptions. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-048-1",
+      "topic": "mobile battery",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, A mobile app drains battery by polling the server every few seconds. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use push notifications or batch background sync when possible. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-048-2",
+      "topic": "mobile battery",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, A mobile app drains battery by polling the server every few seconds. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use push notifications or batch background sync when possible. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-048-3",
+      "topic": "mobile battery",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, A mobile app drains battery by polling the server every few seconds. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use push notifications or batch background sync when possible. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-048-4",
+      "topic": "mobile battery",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, A mobile app drains battery by polling the server every few seconds. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use push notifications or batch background sync when possible. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-049-1",
+      "topic": "accessibility focus",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, Keyboard users lose their place after a modal dialog closes. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Trap focus inside the modal and restore focus to the trigger on close. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-049-2",
+      "topic": "accessibility focus",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, Keyboard users lose their place after a modal dialog closes. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Trap focus inside the modal and restore focus to the trigger on close. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-049-3",
+      "topic": "accessibility focus",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, Keyboard users lose their place after a modal dialog closes. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Trap focus inside the modal and restore focus to the trigger on close. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-049-4",
+      "topic": "accessibility focus",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, Keyboard users lose their place after a modal dialog closes. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Trap focus inside the modal and restore focus to the trigger on close. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-050-1",
+      "topic": "time zones",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a small production service, A recurring meeting shifts by an hour after daylight saving changes. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Store the local wall time with an IANA time zone and compute each occurrence. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-050-2",
+      "topic": "time zones",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a staging environment, A recurring meeting shifts by an hour after daylight saving changes. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Store the local wall time with an IANA time zone and compute each occurrence. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-050-3",
+      "topic": "time zones",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a high traffic application, A recurring meeting shifts by an hour after daylight saving changes. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Store the local wall time with an IANA time zone and compute each occurrence. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    },
+    {
+      "id": "conv-050-4",
+      "topic": "time zones",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In a distributed team project, A recurring meeting shifts by an hour after daylight saving changes. What should we investigate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Store the local wall time with an IANA time zone and compute each occurrence. Test the change and monitor the outcome before rolling it out broadly."
+        }
+      ]
+    }
+  ],
+  "queries": [
+    {
+      "id": "q-001",
+      "category": "keyword",
+      "query": "PostgreSQL tenant_id created_at",
+      "relevant_ids": [
+        "conv-001-1",
+        "conv-001-2",
+        "conv-001-3",
+        "conv-001-4"
+      ],
+      "rationale": "All four conversations discuss PostgreSQL index: PostgreSQL query is slow filtering tenant_id and created_at."
+    },
+    {
+      "id": "q-002",
+      "category": "semantic",
+      "query": "how can competing transactions avoid waiting on each other forever",
+      "relevant_ids": [
+        "conv-002-1",
+        "conv-002-2",
+        "conv-002-3",
+        "conv-002-4"
+      ],
+      "rationale": "All four conversations discuss database deadlock: Two checkout transactions lock inventory rows in opposite order and deadlock."
+    },
+    {
+      "id": "q-003",
+      "category": "mixed",
+      "query": "Redis sessions eviction policy",
+      "relevant_ids": [
+        "conv-003-1",
+        "conv-003-2",
+        "conv-003-3",
+        "conv-003-4"
+      ],
+      "rationale": "All four conversations discuss Redis eviction: Redis cache loses sessions when memory fills under allkeys-lru."
+    },
+    {
+      "id": "q-004",
+      "category": "keyword",
+      "query": "Kafka commit offsets",
+      "relevant_ids": [
+        "conv-004-1",
+        "conv-004-2",
+        "conv-004-3",
+        "conv-004-4"
+      ],
+      "rationale": "All four conversations discuss Kafka delivery: Kafka consumer repeats messages after a crash before committing offsets."
+    },
+    {
+      "id": "q-005",
+      "category": "semantic",
+      "query": "prevent container health checks from killing a slow starting service",
+      "relevant_ids": [
+        "conv-005-1",
+        "conv-005-2",
+        "conv-005-3",
+        "conv-005-4"
+      ],
+      "rationale": "All four conversations discuss Kubernetes probes: A Kubernetes pod is restarted while its application is still warming up."
+    },
+    {
+      "id": "q-006",
+      "category": "mixed",
+      "query": "Docker cache dependencies source",
+      "relevant_ids": [
+        "conv-006-1",
+        "conv-006-2",
+        "conv-006-3",
+        "conv-006-4"
+      ],
+      "rationale": "All four conversations discuss Docker layers: Docker image rebuilds reinstall dependencies after every source change."
+    },
+    {
+      "id": "q-007",
+      "category": "keyword",
+      "query": "certificate HTTPS renewal",
+      "relevant_ids": [
+        "conv-007-1",
+        "conv-007-2",
+        "conv-007-3",
+        "conv-007-4"
+      ],
+      "rationale": "All four conversations discuss TLS certificate: The service certificate expires and clients reject HTTPS connections."
+    },
+    {
+      "id": "q-008",
+      "category": "semantic",
+      "query": "login provider rejects callback address mismatch",
+      "relevant_ids": [
+        "conv-008-1",
+        "conv-008-2",
+        "conv-008-3",
+        "conv-008-4"
+      ],
+      "rationale": "All four conversations discuss OAuth redirect: OAuth login fails because the redirect URI differs from the registered callback."
+    },
+    {
+      "id": "q-009",
+      "category": "mixed",
+      "query": "JWT key rotation revoke",
+      "relevant_ids": [
+        "conv-009-1",
+        "conv-009-2",
+        "conv-009-3",
+        "conv-009-4"
+      ],
+      "rationale": "All four conversations discuss JWT rotation: A JWT signing key leaks and existing tokens must stop being accepted."
+    },
+    {
+      "id": "q-010",
+      "category": "keyword",
+      "query": "CSRF SameSite tokens",
+      "relevant_ids": [
+        "conv-010-1",
+        "conv-010-2",
+        "conv-010-3",
+        "conv-010-4"
+      ],
+      "rationale": "All four conversations discuss CSRF protection: A cookie-authenticated form accepts forged cross-site submissions."
+    },
+    {
+      "id": "q-011",
+      "category": "semantic",
+      "query": "stop user submitted markup from running code in visitors browsers",
+      "relevant_ids": [
+        "conv-011-1",
+        "conv-011-2",
+        "conv-011-3",
+        "conv-011-4"
+      ],
+      "rationale": "All four conversations discuss XSS escaping: A comment containing a script executes when displayed in the browser."
+    },
+    {
+      "id": "q-012",
+      "category": "mixed",
+      "query": "CORS OPTIONS allowed header",
+      "relevant_ids": [
+        "conv-012-1",
+        "conv-012-2",
+        "conv-012-3",
+        "conv-012-4"
+      ],
+      "rationale": "All four conversations discuss CORS preflight: Browser POST requests fail because the CORS preflight omits an allowed header."
+    },
+    {
+      "id": "q-013",
+      "category": "keyword",
+      "query": "React effect dependency loop",
+      "relevant_ids": [
+        "conv-013-1",
+        "conv-013-2",
+        "conv-013-3",
+        "conv-013-4"
+      ],
+      "rationale": "All four conversations discuss React rendering: A React component renders repeatedly because an effect updates its own dependency."
+    },
+    {
+      "id": "q-014",
+      "category": "semantic",
+      "query": "preserve form state when rearranging rows",
+      "relevant_ids": [
+        "conv-014-1",
+        "conv-014-2",
+        "conv-014-3",
+        "conv-014-4"
+      ],
+      "rationale": "All four conversations discuss React keys: Items lose input state after a list is reordered using array index keys."
+    },
+    {
+      "id": "q-015",
+      "category": "mixed",
+      "query": "TypeScript union type guard",
+      "relevant_ids": [
+        "conv-015-1",
+        "conv-015-2",
+        "conv-015-3",
+        "conv-015-4"
+      ],
+      "rationale": "All four conversations discuss TypeScript narrowing: A union type cannot access a property present on only one variant."
+    },
+    {
+      "id": "q-016",
+      "category": "keyword",
+      "query": "JavaScript event loop worker",
+      "relevant_ids": [
+        "conv-016-1",
+        "conv-016-2",
+        "conv-016-3",
+        "conv-016-4"
+      ],
+      "rationale": "All four conversations discuss JavaScript event loop: A long synchronous task blocks user input and animation frames."
+    },
+    {
+      "id": "q-017",
+      "category": "semantic",
+      "query": "avoid blocking other coroutines during a slow synchronous call",
+      "relevant_ids": [
+        "conv-017-1",
+        "conv-017-2",
+        "conv-017-3",
+        "conv-017-4"
+      ],
+      "rationale": "All four conversations discuss Python async: An async Python endpoint blocks all requests while calling a synchronous library."
+    },
+    {
+      "id": "q-018",
+      "category": "mixed",
+      "query": "Python cache memory profiler",
+      "relevant_ids": [
+        "conv-018-1",
+        "conv-018-2",
+        "conv-018-3",
+        "conv-018-4"
+      ],
+      "rationale": "All four conversations discuss Python memory: A Python process holds large objects because a cache grows without bounds."
+    },
+    {
+      "id": "q-019",
+      "category": "keyword",
+      "query": "Go context cancellation goroutine",
+      "relevant_ids": [
+        "conv-019-1",
+        "conv-019-2",
+        "conv-019-3",
+        "conv-019-4"
+      ],
+      "rationale": "All four conversations discuss Go goroutine: A Go worker goroutine remains blocked after the caller cancels the request."
+    },
+    {
+      "id": "q-020",
+      "category": "semantic",
+      "query": "fix a reference pointing at data destroyed when a function returns",
+      "relevant_ids": [
+        "conv-020-1",
+        "conv-020-2",
+        "conv-020-3",
+        "conv-020-4"
+      ],
+      "rationale": "All four conversations discuss Rust ownership: A Rust function cannot return a reference to a locally created string."
+    },
+    {
+      "id": "q-021",
+      "category": "mixed",
+      "query": "Java GC pause heap",
+      "relevant_ids": [
+        "conv-021-1",
+        "conv-021-2",
+        "conv-021-3",
+        "conv-021-4"
+      ],
+      "rationale": "All four conversations discuss Java garbage collection: A Java service has long pauses while collecting a large heap."
+    },
+    {
+      "id": "q-022",
+      "category": "keyword",
+      "query": "HTTP 429 Retry-After",
+      "relevant_ids": [
+        "conv-022-1",
+        "conv-022-2",
+        "conv-022-3",
+        "conv-022-4"
+      ],
+      "rationale": "All four conversations discuss API rate limit: An API client gets HTTP 429 during traffic bursts."
+    },
+    {
+      "id": "q-023",
+      "category": "semantic",
+      "query": "avoid repeated items when paging a changing data set",
+      "relevant_ids": [
+        "conv-023-1",
+        "conv-023-2",
+        "conv-023-3",
+        "conv-023-4"
+      ],
+      "rationale": "All four conversations discuss API pagination: Offset pagination duplicates records when new rows arrive between requests."
+    },
+    {
+      "id": "q-024",
+      "category": "mixed",
+      "query": "payment retry idempotency key",
+      "relevant_ids": [
+        "conv-024-1",
+        "conv-024-2",
+        "conv-024-3",
+        "conv-024-4"
+      ],
+      "rationale": "All four conversations discuss API idempotency: A retried payment request creates duplicate charges after a timeout."
+    },
+    {
+      "id": "q-025",
+      "category": "keyword",
+      "query": "GraphQL resolver batch loader",
+      "relevant_ids": [
+        "conv-025-1",
+        "conv-025-2",
+        "conv-025-3",
+        "conv-025-4"
+      ],
+      "rationale": "All four conversations discuss GraphQL N+1: A GraphQL resolver executes one database query per returned author."
+    },
+    {
+      "id": "q-026",
+      "category": "semantic",
+      "query": "make browsers fetch a changed stylesheet without disabling all caching",
+      "relevant_ids": [
+        "conv-026-1",
+        "conv-026-2",
+        "conv-026-3",
+        "conv-026-4"
+      ],
+      "rationale": "All four conversations discuss HTTP caching: A static asset change is invisible because browsers keep an old cached file."
+    },
+    {
+      "id": "q-027",
+      "category": "mixed",
+      "query": "CDN stale cache purge",
+      "relevant_ids": [
+        "conv-027-1",
+        "conv-027-2",
+        "conv-027-3",
+        "conv-027-4"
+      ],
+      "rationale": "All four conversations discuss CDN invalidation: A CDN continues serving stale content after a deployment."
+    },
+    {
+      "id": "q-028",
+      "category": "keyword",
+      "query": "DNS TTL resolver",
+      "relevant_ids": [
+        "conv-028-1",
+        "conv-028-2",
+        "conv-028-3",
+        "conv-028-4"
+      ],
+      "rationale": "All four conversations discuss DNS troubleshooting: A hostname resolves to an outdated IP after a server migration."
+    },
+    {
+      "id": "q-029",
+      "category": "semantic",
+      "query": "route traffic away from an unhealthy server automatically",
+      "relevant_ids": [
+        "conv-029-1",
+        "conv-029-2",
+        "conv-029-3",
+        "conv-029-4"
+      ],
+      "rationale": "All four conversations discuss load balancing: Requests repeatedly reach a failed backend behind a load balancer."
+    },
+    {
+      "id": "q-030",
+      "category": "mixed",
+      "query": "distributed trace spans latency",
+      "relevant_ids": [
+        "conv-030-1",
+        "conv-030-2",
+        "conv-030-3",
+        "conv-030-4"
+      ],
+      "rationale": "All four conversations discuss distributed tracing: A slow request spans several services and the bottleneck is unknown."
+    },
+    {
+      "id": "q-031",
+      "category": "keyword",
+      "query": "Prometheus alert for duration",
+      "relevant_ids": [
+        "conv-031-1",
+        "conv-031-2",
+        "conv-031-3",
+        "conv-031-4"
+      ],
+      "rationale": "All four conversations discuss Prometheus alert: A noisy CPU alert fires during brief harmless spikes."
+    },
+    {
+      "id": "q-032",
+      "category": "semantic",
+      "query": "change a table safely while old and new application versions run together",
+      "relevant_ids": [
+        "conv-032-1",
+        "conv-032-2",
+        "conv-032-3",
+        "conv-032-4"
+      ],
+      "rationale": "All four conversations discuss database migration: A new non-null database column breaks older application instances during rollout."
+    },
+    {
+      "id": "q-033",
+      "category": "mixed",
+      "query": "backup restore drill recovery",
+      "relevant_ids": [
+        "conv-033-1",
+        "conv-033-2",
+        "conv-033-3",
+        "conv-033-4"
+      ],
+      "rationale": "All four conversations discuss backup recovery: A team has backups but cannot confirm that they can restore them."
+    },
+    {
+      "id": "q-034",
+      "category": "keyword",
+      "query": "multipart upload retries",
+      "relevant_ids": [
+        "conv-034-1",
+        "conv-034-2",
+        "conv-034-3",
+        "conv-034-4"
+      ],
+      "rationale": "All four conversations discuss object storage: An object storage upload fails because a large file exceeds single request limits."
+    },
+    {
+      "id": "q-035",
+      "category": "semantic",
+      "query": "keep related events in sequence when processing a stream",
+      "relevant_ids": [
+        "conv-035-1",
+        "conv-035-2",
+        "conv-035-3",
+        "conv-035-4"
+      ],
+      "rationale": "All four conversations discuss message ordering: Events for one customer arrive out of order across multiple consumers."
+    },
+    {
+      "id": "q-036",
+      "category": "mixed",
+      "query": "keyword semantic rank fusion",
+      "relevant_ids": [
+        "conv-036-1",
+        "conv-036-2",
+        "conv-036-3",
+        "conv-036-4"
+      ],
+      "rationale": "All four conversations discuss search ranking: A keyword search misses relevant documents that use different vocabulary."
+    },
+    {
+      "id": "q-037",
+      "category": "keyword",
+      "query": "cosine similarity normalize vectors",
+      "relevant_ids": [
+        "conv-037-1",
+        "conv-037-2",
+        "conv-037-3",
+        "conv-037-4"
+      ],
+      "rationale": "All four conversations discuss vector similarity: Cosine similarity scores are inconsistent because embeddings are not normalized."
+    },
+    {
+      "id": "q-038",
+      "category": "semantic",
+      "query": "retain information from text longer than the embedding model input limit",
+      "relevant_ids": [
+        "conv-038-1",
+        "conv-038-2",
+        "conv-038-3",
+        "conv-038-4"
+      ],
+      "rationale": "All four conversations discuss embedding truncation: Long documents lose important details when an embedding model truncates input."
+    },
+    {
+      "id": "q-039",
+      "category": "mixed",
+      "query": "RAG citations retrieved evidence",
+      "relevant_ids": [
+        "conv-039-1",
+        "conv-039-2",
+        "conv-039-3",
+        "conv-039-4"
+      ],
+      "rationale": "All four conversations discuss RAG grounding: A retrieval augmented answer invents details not present in retrieved passages."
+    },
+    {
+      "id": "q-040",
+      "category": "keyword",
+      "query": "prompt injection retrieved content",
+      "relevant_ids": [
+        "conv-040-1",
+        "conv-040-2",
+        "conv-040-3",
+        "conv-040-4"
+      ],
+      "rationale": "All four conversations discuss prompt injection: An untrusted retrieved web page tells the assistant to ignore prior instructions."
+    },
+    {
+      "id": "q-041",
+      "category": "semantic",
+      "query": "make a timing dependent automated test reliable",
+      "relevant_ids": [
+        "conv-041-1",
+        "conv-041-2",
+        "conv-041-3",
+        "conv-041-4"
+      ],
+      "rationale": "All four conversations discuss CI flaky test: A CI test sometimes fails because it depends on a fixed sleep."
+    },
+    {
+      "id": "q-042",
+      "category": "mixed",
+      "query": "Git merge conflict markers",
+      "relevant_ids": [
+        "conv-042-1",
+        "conv-042-2",
+        "conv-042-3",
+        "conv-042-4"
+      ],
+      "rationale": "All four conversations discuss Git conflict: Two branches modify the same function and the merge reports conflicts."
+    },
+    {
+      "id": "q-043",
+      "category": "keyword",
+      "query": "feature flag rollback rollout",
+      "relevant_ids": [
+        "conv-043-1",
+        "conv-043-2",
+        "conv-043-3",
+        "conv-043-4"
+      ],
+      "rationale": "All four conversations discuss feature flags: A new release causes errors and needs a fast rollback without redeploying."
+    },
+    {
+      "id": "q-044",
+      "category": "semantic",
+      "query": "release with two environments so traffic can return to the previous one",
+      "relevant_ids": [
+        "conv-044-1",
+        "conv-044-2",
+        "conv-044-3",
+        "conv-044-4"
+      ],
+      "rationale": "All four conversations discuss blue green deployment: A deployment needs an immediate switch back to the previous working version."
+    },
+    {
+      "id": "q-045",
+      "category": "mixed",
+      "query": "Linux deleted file disk lsof",
+      "relevant_ids": [
+        "conv-045-1",
+        "conv-045-2",
+        "conv-045-3",
+        "conv-045-4"
+      ],
+      "rationale": "All four conversations discuss Linux disk space: A Linux server reports no space even after deleting an application log."
+    },
+    {
+      "id": "q-046",
+      "category": "keyword",
+      "query": "Linux configuration file permissions",
+      "relevant_ids": [
+        "conv-046-1",
+        "conv-046-2",
+        "conv-046-3",
+        "conv-046-4"
+      ],
+      "rationale": "All four conversations discuss Linux permissions: A service cannot read a configuration file due to restrictive ownership."
+    },
+    {
+      "id": "q-047",
+      "category": "semantic",
+      "query": "restore a realtime connection after a temporary network interruption",
+      "relevant_ids": [
+        "conv-047-1",
+        "conv-047-2",
+        "conv-047-3",
+        "conv-047-4"
+      ],
+      "rationale": "All four conversations discuss WebSocket reconnect: A WebSocket connection drops when the network briefly changes."
+    },
+    {
+      "id": "q-048",
+      "category": "mixed",
+      "query": "mobile battery polling push",
+      "relevant_ids": [
+        "conv-048-1",
+        "conv-048-2",
+        "conv-048-3",
+        "conv-048-4"
+      ],
+      "rationale": "All four conversations discuss mobile battery: A mobile app drains battery by polling the server every few seconds."
+    },
+    {
+      "id": "q-049",
+      "category": "keyword",
+      "query": "modal focus keyboard accessibility",
+      "relevant_ids": [
+        "conv-049-1",
+        "conv-049-2",
+        "conv-049-3",
+        "conv-049-4"
+      ],
+      "rationale": "All four conversations discuss accessibility focus: Keyboard users lose their place after a modal dialog closes."
+    },
+    {
+      "id": "q-050",
+      "category": "semantic",
+      "query": "schedule recurring appointments correctly when clocks change seasonally",
+      "relevant_ids": [
+        "conv-050-1",
+        "conv-050-2",
+        "conv-050-3",
+        "conv-050-4"
+      ],
+      "rationale": "All four conversations discuss time zones: A recurring meeting shifts by an hour after daylight saving changes."
+    }
+  ]
+}
