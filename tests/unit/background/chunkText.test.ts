@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import { chunkText, expandToChunks } from '../../../src/background/index'
+import { chunkText, expandToChunks } from '../../../src/background/chunking'
 import { makeRecord } from '../../__fixtures__/records'
 
 const CHUNK_SIZE = 500
